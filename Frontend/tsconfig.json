@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "types": [],
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "strict": false
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "components/**/*.tsx", "App.tsx", "index.tsx", "types.ts", "translations.ts", "global.d.ts"],
+  "exclude": ["node_modules", "Project_Split", "cni-tunisia---modernized-portal (6)"]
+}

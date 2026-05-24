@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-kufi: 'Reem Kufi', sans-serif;
+  --font-amiri: 'Amiri', serif;
+
+  --color-kufi-dark: #f8fafc;
+  --color-kufi-surface: #ffffff;
+  --color-kufi-cyan: #1e40af;
+  --color-kufi-text: #1e293b;
+
+  --color-primary-500: #2563eb;
+  --color-primary-600: #1e40af;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+  }
+  
+  @keyframes pulse-glow {
+    0%, 100% { filter: drop-shadow(0 0 20px rgba(6, 182, 212, 0.3)); }
+    50% { filter: drop-shadow(0 0 40px rgba(6, 182, 212, 0.6)); }
+  }
+  
+  @keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  
+  @keyframes reveal {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes shimmer {
+    0% { background-position: -1000px 0; }
+    100% { background-position: 1000px 0; }
+  }
+  
+  @keyframes glow-pulse {
+    0%, 100% { box-shadow: 0 0 20px rgba(14, 165, 233, 0.5); }
+    50% { box-shadow: 0 0 40px rgba(6, 182, 212, 0.8); }
+  }
+
+  @keyframes gradient-flow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  /* Helper class animations */
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-glow: pulse-glow 3s ease-in-out infinite;
+  --animate-spin-slow: spin-slow 30s linear infinite;
+  --animate-reveal: reveal 1s ease-out forwards;
+  --animate-shimmer: shimmer 3s infinite;
+  --animate-glow-pulse: glow-pulse 2s ease-in-out infinite;
+  --animate-gradient-flow: gradient-flow 6s ease infinite;
+  --animate-flag-wave: flag-wave 3s ease-in-out infinite;
+}
+
+@keyframes flag-wave {
+  0% { transform: rotate(0deg) skew(0deg, 0deg) translateY(0px); }
+  20% { transform: rotate(-1deg) skew(3deg, 2deg) translateY(-1px); }
+  40% { transform: rotate(1deg) skew(-2deg, -1deg) translateY(1px); }
+  60% { transform: rotate(-1.5deg) skew(4deg, 3deg) translateY(-1.5px); }
+  80% { transform: rotate(1.5deg) skew(-3deg, -2deg) translateY(1.5px); }
+  100% { transform: rotate(0deg) skew(0deg, 0deg) translateY(0px); }
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply antialiased text-kufi-text bg-kufi-dark;
+  }
+}
+
+@layer components {
+  .geometric-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2306B6D4' stroke-width='0.5' opacity='0.15'%3E%3Cpath d='M0 0L40 40L0 80M80 0L40 40L80 80M0 0L80 0M0 80L80 80M40 0L40 80M0 40L80 40'/%3E%3Ccircle cx='40' cy='40' r='20'/%3E%3Ccircle cx='40' cy='40' r='10'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .zellige-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2306B6D4' stroke-width='1' opacity='0.1'%3E%3Cpolygon points='30,0 60,30 30,60 0,30'/%3E%3Cpolygon points='30,10 50,30 30,50 10,30'/%3E%3Cline x1='30' y1='0' x2='30' y2='60'/%3E%3Cline x1='0' y1='30' x2='60' y2='30'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .gradient-border {
+    @apply p-[2px] bg-gradient-to-br from-kufi-cyan via-[#0369A1] to-kufi-cyan rounded-lg;
+  }
+
+  .card-hover {
+    @apply transition-all duration-500;
+    transition-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+
+  .card-hover:hover {
+    @apply -translate-y-2 scale-[1.02];
+  }
+
+  .kufi-font { font-family: var(--font-kufi); }
+  .amiri-font { font-family: var(--font-amiri); }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-kufi-cyan text-kufi-dark font-bold hover:bg-white hover:text-kufi-cyan transition-all rounded-lg shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-transparent text-kufi-cyan border border-kufi-cyan/30 font-bold hover:border-kufi-cyan transition-all rounded-lg;
+  }
+}
+

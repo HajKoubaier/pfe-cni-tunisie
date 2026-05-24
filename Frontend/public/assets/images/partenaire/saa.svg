@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <rect width="400" height="200" fill="#ffffff"/>
+  <circle cx="80" cy="100" r="40" fill="#fbb034" opacity="0.8"/>
+  <text x="50%" y="55%" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#362208" text-anchor="middle" dominant-baseline="middle">SAA Assurances</text>
+</svg>

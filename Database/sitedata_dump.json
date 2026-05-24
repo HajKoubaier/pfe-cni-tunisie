@@ -1,0 +1,2257 @@
+{
+  "_id": "main",
+  "__v": 0,
+  "articles": [
+    {
+      "id": "eos23g6us",
+      "title": {
+        "fr": "La Direction de la Communication du CNI : Catalyseur de la Transformation Digitale",
+        "ar": "",
+        "en": ""
+      },
+      "author": "Admin CNI",
+      "date": "19/04/2026",
+      "category": "Stratégie & Innovation",
+      "content": {
+        "fr": "Célébrant un demi-siècle d'excellence, le CNI réaffirme sa position de leader dans la transformation digitale de l'État. De l'informatisation des premiers registres nationaux jusqu'au déploiement du G-Cloud souverain, notre mission reste la même : offrir une infrastructure technologique robuste et sécurisée. Face aux défis de l'Intelligence Artificielle et de la Cybersécurité, le CNI investit aujourd'hui dans de nouvelles solutions pour garantir une administration plus agile et proche du citoyen.",
+        "ar": "fdghgukhjhfdygfkjnjhgjknkjhbvfjh",
+        "en": ""
+      },
+      "imageUrl": "/assets/logos/ati.png",
+      "status": "draft"
+    }
+  ],
+  "features": [
+    {
+      "id": "feat-1",
+      "iconName": "Shield",
+      "title": {
+        "fr": "Secured",
+        "ar": "مؤمن",
+        "en": "Secured"
+      },
+      "subtitle": {
+        "fr": "ISO CERTIFIED",
+        "ar": "شهادة ISO",
+        "en": "ISO CERTIFIED"
+      }
+    },
+    {
+      "id": "feat-2",
+      "iconName": "Globe",
+      "title": {
+        "fr": "National",
+        "ar": "وطني",
+        "en": "National"
+      },
+      "subtitle": {
+        "fr": "G-CLOUD NETWORK",
+        "ar": "شبكة G-CLOUD",
+        "en": "G-CLOUD NETWORK"
+      }
+    },
+    {
+      "id": "feat-3",
+      "iconName": "Award",
+      "title": {
+        "fr": "50 Years",
+        "ar": "50 سنة",
+        "en": "50 Years"
+      },
+      "subtitle": {
+        "fr": "OF EXCELLENCE",
+        "ar": "من التميز",
+        "en": "OF EXCELLENCE"
+      }
+    }
+  ],
+  "footer": {
+    "description": {
+      "fr": "L'institution nationale de référence dédiée à l'implémentation des stratégies numériques et à la souveraineté informationnelle de l'État Tunisien.",
+      "ar": "المؤسسة الوطنية المرجعية المكلفة بتنفيذ الاستراتيجيات الرقمية والسيادة المعلوماتية للدولة التونسية.",
+      "en": "The national reference institution dedicated to implementing digital strategies and the informational sovereignty of the Tunisian State."
+    },
+    "address": {
+      "fr": "17, rue Belhassen Ben Chaâbane 1005 El Omrane, Tunis",
+      "ar": "17 نهج بلحسن بن شعبان 1005 العمران ، تونس",
+      "en": "17, Belhassen Ben Chaabane Street 1005 El Omrane, Tunis"
+    },
+    "phone": "+216 71 783 055",
+    "email": "contact@cni.tn",
+    "socialLinks": [
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/CNI.Tunisie"
+      },
+      {
+        "platform": "Twitter",
+        "url": "https://twitter.com/CNI_Tunisie"
+      },
+      {
+        "platform": "Linkedin",
+        "url": "https://www.linkedin.com/company/centre-national-de-l'informatique"
+      }
+    ],
+    "usefulLinks": [
+      {
+        "label": {
+          "fr": "Ministère des Technologies de la Communication",
+          "ar": "وزارة تكنولوجيات الاتصال",
+          "en": "MTC"
+        },
+        "url": "https://www.mtc.gov.tn/"
+      },
+      {
+        "label": {
+          "fr": "tunisie  telecom",
+          "ar": "بوابة الإدارة",
+          "en": "Administration.tn"
+        },
+        "url": "https://www.tunisietelecom.tn/particulier/"
+      },
+      {
+        "label": {
+          "fr": "Agence Nationale de la Cybersécurité en Tunisie",
+          "ar": "الوكالة الوطنية للسلامة المعلوماتية",
+          "en": "ANSI"
+        },
+        "url": "https://www.ancs.tn/"
+      },
+      {
+        "label": {
+          "fr": "Open Data",
+          "ar": "بوابة البيانات المفتوحة",
+          "en": "Open Data Portal"
+        },
+        "url": "https://data.gov.tn/fr/"
+      },
+      {
+        "label": {
+          "fr": "Smart tunisia",
+          "ar": "رابط جديد",
+          "en": "New Link"
+        },
+        "url": "http://www.smarttunisia.tn/"
+      },
+      {
+        "label": {
+          "fr": " Poste Tunisienne ",
+          "ar": "رابط جديد",
+          "en": "New Link"
+        },
+        "url": "https://www.poste.tn/"
+      },
+      {
+        "label": {
+          "fr": "Agence Nationale pour l'Emploi et le Travail ",
+          "ar": "رابط جديد",
+          "en": "New Link"
+        },
+        "url": "https://www.emploi.nat.tn/fo/Fr/global.php"
+      },
+      {
+        "label": {
+          "fr": "  Portail de l'Administration Tunisienne",
+          "ar": "رابط جديد",
+          "en": "New Link"
+        },
+        "url": "https://fr.tunisie.gov.tn/"
+      },
+      {
+        "label": {
+          "fr": " Agence Nationale de la Certification Electronique",
+          "ar": "رابط جديد",
+          "en": "New Link"
+        },
+        "url": "https://www.tuntrust.tn/"
+      }
+    ],
+    "certifications": [
+      {
+        "id": "iso",
+        "url": "/assets/images/news/1776790403358-iso_cert.png",
+        "label": {
+          "fr": "Certification ISO",
+          "ar": "شهادة ISO",
+          "en": "ISO Certification"
+        }
+      },
+      {
+        "id": "qr",
+        "url": "/assets/images/news/1777310361471.png",
+        "label": {
+          "fr": "QR Code",
+          "ar": "رمز QR",
+          "en": "QR Code"
+        }
+      }
+    ]
+  },
+  "globalSettings": {
+    "siteLogo": "/assets/images/logo/cni_logo.png",
+    "drapeauUrl": "/assets/images/news/1777657797928.png",
+    "republiqueTunisienne": {
+      "fr": "République Tunisienne",
+      "ar": "",
+      "en": ""
+    },
+    "ministereTechnologie": {
+      "fr": "Ministère  De Technologie Et Communication",
+      "ar": "",
+      "en": ""
+    }
+  },
+  "hero": [
+    {
+      "id": "concours-2024",
+      "badge": {
+        "fr": "CONCOURS",
+        "ar": "مناظرة",
+        "en": "COMPETITION"
+      },
+      "title": {
+        "fr": "Rejoignez le CNI",
+        "ar": "إلتحق بالمركز الوطني للإعلامية",
+        "en": "Join CNI"
+      },
+      "subtitle": {
+        "fr": "Bannière Officielle",
+        "ar": "البلاغ الرسمي",
+        "en": "Official Banner"
+      },
+      "description": {
+        "fr": "Recrutement 2024 : Consultez les listes des candidats et les résultats des épreuves.",
+        "ar": "إنتداب 2024: اطلع على قائمات المترشحين ونتائج الاختبارات.",
+        "en": "Recruitment 2024: Check candidate lists and test results."
+      },
+      "imageUrl": "/assets/images/images-laterales/hero_recruitment.png",
+      "ctaText": {
+        "fr": "Voir Détails",
+        "ar": "التفاصيل",
+        "en": "View Details"
+      },
+      "ctaLink": "#news"
+    },
+    {
+      "id": "slide-1",
+      "badge": {
+        "fr": "Excellence Numérique",
+        "ar": "التميز الرقمي",
+        "en": "Digital Excellence"
+      },
+      "title": {
+        "fr": "Centre National de l'Informatique",
+        "ar": "المركز الوطني للإعلامية",
+        "en": "National IT Center"
+      },
+      "subtitle": {
+        "fr": "Pilote de la stratégie numérique de l'État",
+        "ar": "قاطرة الإستراتيجية الرقمية للدولة",
+        "en": "Pilot of the State's digital strategy"
+      },
+      "description": {
+        "fr": "Le CNI œuvre depuis 50 ans pour la modernisation de l'administration tunisienne et la mise en place d'une infrastructure numérique souveraine.",
+        "ar": "يعمل المركز الوطني للإعلامية منذ 50 عامًا على تحديث الإدارة التونسية وإرساء بنية تحتية رقمية سيادية.",
+        "en": "CNI has been working for 50 years to modernize the Tunisian administration and set up a sovereign digital infrastructure."
+      },
+      "imageUrl": "/assets/images/images-laterales/hero_50th.jpg",
+      "ctaText": {
+        "fr": "Nos Services",
+        "ar": "خدماتنا",
+        "en": "Our Services"
+      }
+    },
+    {
+      "id": "slide-2",
+      "badge": {
+        "fr": "Sécurité & Cloud",
+        "ar": "الأمن والسحابة",
+        "en": "Security & Cloud"
+      },
+      "title": {
+        "fr": "G-Cloud National",
+        "ar": "السحابة الوطنية G-Cloud",
+        "en": "National G-Cloud"
+      },
+      "subtitle": {
+        "fr": "Hébergement sécurisé et souverain",
+        "ar": "استضافة آمنة وسيادية",
+        "en": "Secure and sovereign hosting"
+      },
+      "description": {
+        "fr": "Offrir aux structures publiques une infrastructure Cloud performante, sécurisée et hautement disponible.",
+        "ar": "توفير بنية تحتية سحابية عالية الأداء وآمنة وعالية التوفر للهياكل العمومية.",
+        "en": "Providing public structures with a high-performance, secure, and highly available Cloud infrastructure."
+      },
+      "imageUrl": "/assets/images/images-laterales/hero_workspace.png",
+      "ctaText": {
+        "fr": "Découvrir G-Cloud",
+        "ar": "اكتشف السحابة",
+        "en": "Discover G-Cloud"
+      },
+      "ctaLink": "https://www.cni.tn/services/g-cloud"
+    }
+  ],
+  "homeDisposition": [
+    "hero",
+    "services",
+    "features",
+    "presentation",
+    "projects",
+    "news",
+    "articles",
+    "partners"
+  ],
+  "mainMenu": [
+    {
+      "id": "1",
+      "label": {
+        "fr": "Accueil",
+        "ar": "الرئيسية",
+        "en": "Home"
+      },
+      "view": "home",
+      "iconName": "target"
+    },
+    {
+      "id": "2",
+      "label": {
+        "fr": "A PROPOS DE NOUS",
+        "ar": "من نحن",
+        "en": "ABOUT US"
+      },
+      "view": "about",
+      "subItems": [
+        {
+          "id": "2.1",
+          "label": {
+            "fr": "Présentation du CNI",
+            "ar": "عرض المركز",
+            "en": "Presentation"
+          },
+          "view": "presentation",
+          "iconName": "target"
+        },
+        {
+          "id": "2.2",
+          "label": {
+            "fr": "Historique",
+            "ar": "تاريخنا",
+            "en": "History"
+          },
+          "view": "history",
+          "iconName": "history"
+        },
+        {
+          "id": "2.3",
+          "label": {
+            "fr": "Ressources",
+            "ar": "الموارد",
+            "en": "Resources"
+          },
+          "view": "resources",
+          "iconName": "users"
+        },
+        {
+          "id": "2.4",
+          "label": {
+            "fr": "Références",
+            "ar": "المراجع",
+            "en": "References"
+          },
+          "view": "references",
+          "iconName": "book"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "label": {
+        "fr": "PRESTATIONS",
+        "ar": "الخدمات",
+        "en": "SERVICES"
+      },
+      "view": "services",
+      "subItems": [
+        {
+          "id": "3.1",
+          "label": {
+            "fr": "Etudes et conseil",
+            "ar": "دراسات واستشارات",
+            "en": "Consulting"
+          },
+          "view": "consulting",
+          "iconName": "target",
+          "sections": [
+            {
+              "id": "sec-1",
+              "type": "title",
+              "title": {
+                "fr": "Consulting Stratégique",
+                "ar": "الاستشارات الاستراتيجية",
+                "en": "Strategic Consulting"
+              }
+            },
+            {
+              "id": "sec-2",
+              "type": "text",
+              "title": {
+                "fr": "Notre expertise",
+                "ar": "خبرتنا",
+                "en": "Our expertise"
+              },
+              "content": {
+                "fr": "Accompagnement des organismes publics dans leur transformation digitale.",
+                "ar": "مرافقة الهياكل العمومية في تحولها الرقمي.",
+                "en": "Guiding public organizations in their digital transformation."
+              }
+            }
+          ]
+        },
+        {
+          "id": "3.2",
+          "label": {
+            "fr": "Maitrises d’ouvrage",
+            "ar": "متابعة المشاريع",
+            "en": "Project management"
+          },
+          "view": "project-management",
+          "iconName": "laptop",
+          "sections": [
+            {
+              "id": "sec-3",
+              "type": "title",
+              "title": {
+                "fr": "Gestion de Projets",
+                "ar": "إدارة المشاريع",
+                "en": "Project Management"
+              }
+            },
+            {
+              "id": "sec-4",
+              "type": "text",
+              "title": {
+                "fr": "Assistance",
+                "ar": "المساعدة",
+                "en": "Assistance"
+              },
+              "content": {
+                "fr": "Pilotage technique et fonctionnel de bout en bout.",
+                "ar": "قيادة فنية وتقنية من البداية إلى النهاية.",
+                "en": "End-to-end technical and functional management."
+              }
+            }
+          ]
+        },
+        {
+          "id": "3.3",
+          "label": {
+            "fr": "Développement",
+            "ar": "تطوير البرمجيات",
+            "en": "Development"
+          },
+          "view": "development",
+          "iconName": "code",
+          "sections": [
+            {
+              "id": "sec-5",
+              "type": "title",
+              "title": {
+                "fr": "Ingénierie Logicielle",
+                "ar": "هندسة البرمجيات",
+                "en": "Software Engineering"
+              }
+            },
+            {
+              "id": "sec-6",
+              "type": "text",
+              "title": {
+                "fr": "Technologies",
+                "ar": "التقنيات",
+                "en": "Technologies"
+              },
+              "content": {
+                "fr": "Développement sur mesure Java, .NET, PHP, Angular, React.",
+                "ar": "تطوير مخصص باستخدام أحدث التقنيات.",
+                "en": "Custom development using modern frameworks."
+              }
+            },
+            {
+              "id": "sec-7",
+              "type": "list_item",
+              "title": {
+                "fr": "Méthodologie Agile",
+                "ar": "منهجية أجايل",
+                "en": "Agile Methodology"
+              }
+            }
+          ]
+        },
+        {
+          "id": "3.4",
+          "label": {
+            "fr": "Hébergement",
+            "ar": "الاستضافة",
+            "en": "Hosting"
+          },
+          "view": "hosting",
+          "iconName": "database",
+          "sections": [
+            {
+              "id": "sec-8",
+              "type": "title",
+              "title": {
+                "fr": "Cloud Gouvernemental",
+                "ar": "السحابة الحكومية",
+                "en": "Government Cloud"
+              }
+            },
+            {
+              "id": "sec-9",
+              "type": "text",
+              "title": {
+                "fr": "Infrastructures",
+                "ar": "البنية التحتية",
+                "en": "Infrastructures"
+              },
+              "content": {
+                "fr": "Hébergement haute disponibilité dans nos Data Centers sécurisés (Disponibilité 99.9%).",
+                "ar": "استضافة عالية التوفر في مراكز البيانات الآمنة لدينا.",
+                "en": "High availability hosting in our secure Data Centers."
+              }
+            },
+            {
+              "id": "sec-10",
+              "type": "list_item",
+              "title": {
+                "fr": "Serveurs Dédiés et Mutualisés",
+                "ar": "خوادم مخصصة ومشتركة",
+                "en": "Dedicated and Shared Servers"
+              }
+            },
+            {
+              "id": "sec-11",
+              "type": "list_item",
+              "title": {
+                "fr": "Protection Anti-DDoS",
+                "ar": "حماية ضد الهجمات",
+                "en": "Anti-DDoS Protection"
+              }
+            }
+          ]
+        },
+        {
+          "id": "3.5",
+          "label": {
+            "fr": "Réseaux et sécurité",
+            "ar": "الشبكات والأمن",
+            "en": "Networks & Security"
+          },
+          "view": "interoperability",
+          "iconName": "shieldcheck",
+          "sections": [
+            {
+              "id": "sec-12",
+              "type": "title",
+              "title": {
+                "fr": "Cybersécurité",
+                "ar": "الأمن السيبراني",
+                "en": "Cybersecurity"
+              }
+            },
+            {
+              "id": "sec-13",
+              "type": "text",
+              "title": {
+                "fr": "Protection",
+                "ar": "الحماية",
+                "en": "Protection"
+              },
+              "content": {
+                "fr": "Sécurisation des échanges et interopérabilité des systèmes.",
+                "ar": "تأمين التبادلات والتشغيل البيني للأنظمة.",
+                "en": "Securing exchanges and systems interoperability."
+              }
+            }
+          ]
+        },
+        {
+          "id": "3.6",
+          "label": {
+            "fr": "Continuité d'activité",
+            "ar": "تواصل النشاط",
+            "en": "Business continuity"
+          },
+          "view": "business-continuity",
+          "iconName": "globe",
+          "sections": [
+            {
+              "id": "sec-14",
+              "type": "title",
+              "title": {
+                "fr": "Plan de Continuité PCA",
+                "ar": "خطة استمرارية الأعمال",
+                "en": "Business Continuity Plan"
+              }
+            },
+            {
+              "id": "sec-15",
+              "type": "text",
+              "title": {
+                "fr": "Sauvegarde",
+                "ar": "النسخ الاحتياطي",
+                "en": "Backup"
+              },
+              "content": {
+                "fr": "Solutions de Backup et de reprise d'activité après sinistre (PRA).",
+                "ar": "حلول النسخ الاحتياطي واسترداد الكوارث.",
+                "en": "Backup and Disaster Recovery Solutions."
+              }
+            }
+          ]
+        },
+        {
+          "id": "3.7",
+          "label": {
+            "fr": "Déploiement et Assistance",
+            "ar": "النشر والمساعدة",
+            "en": "Deployment"
+          },
+          "view": "deployment",
+          "iconName": "users",
+          "sections": [
+            {
+              "id": "sec-16",
+              "type": "title",
+              "title": {
+                "fr": "Support Technique",
+                "ar": "الدعم الفني",
+                "en": "Technical Support"
+              }
+            },
+            {
+              "id": "sec-17",
+              "type": "text",
+              "title": {
+                "fr": "Assistance 24/7",
+                "ar": "مساعدة على مدار الساعة",
+                "en": "24/7 Support"
+              },
+              "content": {
+                "fr": "Une équipe dédiée pour assister vos opérateurs.",
+                "ar": "فريق مخصص لمساعدة المشغلين لديك.",
+                "en": "A dedicated team to assist your operations."
+              }
+            }
+          ]
+        },
+        {
+          "id": "3.8",
+          "label": {
+            "fr": "Formation & certification",
+            "ar": "تكوين وشهائد",
+            "en": "Training"
+          },
+          "view": "training",
+          "iconName": "monitor",
+          "sections": [
+            {
+              "id": "sec-18",
+              "type": "title",
+              "title": {
+                "fr": "Centre de Formation",
+                "ar": "مركز التدريب",
+                "en": "Training Center"
+              }
+            },
+            {
+              "id": "sec-19",
+              "type": "text",
+              "title": {
+                "fr": "Certifications",
+                "ar": "الشهادات",
+                "en": "Certifications"
+              },
+              "content": {
+                "fr": "Transfert de compétences et certifications internationales.",
+                "ar": "نقل المهارات والشهادات الدولية.",
+                "en": "Skills transfer and international certifications."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "label": {
+        "fr": "DOCUMENTS",
+        "ar": "الوثائق",
+        "en": "DOCUMENTS"
+      },
+      "view": "documents",
+      "subItems": []
+    },
+    {
+      "id": "5",
+      "label": {
+        "fr": "APPELS D'OFFRES",
+        "ar": "طلبات العروض",
+        "en": "TENDERS"
+      },
+      "view": "tenders"
+    },
+    {
+      "id": "6",
+      "label": {
+        "fr": "CONTACT",
+        "ar": "اتصل بنا",
+        "en": "CONTACT"
+      },
+      "view": "contact"
+    },
+    {
+      "id": "7",
+      "label": {
+        "fr": "INTERNATIONAL",
+        "ar": "دولي",
+        "en": "INTERNATIONAL"
+      },
+      "view": "international",
+      "iconName": "globe"
+    }
+  ],
+  "media": [],
+  "news": [
+    {
+      "id": "new-gnz4wzinr",
+      "title": {
+        "fr": "formation",
+        "ar": "",
+        "en": ""
+      },
+      "date": "29/04/2026",
+      "summary": {
+        "fr": "",
+        "ar": "إعلان نتائج البيع بآلية الظروف المغلقة وآلية المزاد العلني الخمس سيارات إدارية زال الإنتفاع بها",
+        "en": "Announcement of the Results of the Sale via Closed Bidding and Public Auction of Five Administrative Vehicles That Are No Longer in Use"
+      },
+      "imageUrl": "/assets/images/news/1777499195048.png",
+      "videoUrl": "",
+      "content": {
+        "fr": "Annonce des résultats de la vente, par voie d'appel d'offres restreint et d'enchères publiques, de cinq véhicules de service dont l'utilisation a pris fin",
+        "ar": "",
+        "en": ""
+      },
+      "pdfFiles": [
+        {
+          "title": {
+            "fr": "",
+            "ar": "",
+            "en": ""
+          },
+          "url": "/documents/1777499228071.pdf"
+        }
+      ]
+    },
+    {
+      "id": "concours-recrutement",
+      "title": {
+        "fr": "CONCOURS DE RECRUTEMENT : DOCUMENTS ET RÉSULTATS",
+        "ar": "مناظرات الانتداب: الوثائق والنتائج",
+        "en": "RECRUITMENT COMPETITION: DOCUMENTS AND RESULTS"
+      },
+      "date": "16/04/2026",
+      "imageUrl": "/assets/images/news/1777313709442.png",
+      "summary": {
+        "fr": "Retrouvez tous les documents PDF relatifs aux concours de recrutement d'ingénieurs, techniciens et administratifs.",
+        "ar": "تجدون هنا كافة الوثائق الخاصة بمناظرات انتداب المهندسين والتقنيين والإداريين.",
+        "en": "Find all PDF documents related to the recruitment competitions for engineers, technicians, and administrators."
+      },
+      "content": {
+        "fr": "",
+        "ar": "\n        <div style=\"font-family: 'Amiri', serif; text-align: right;\" dir=\"rtl\">\n          <p style=\"margin-bottom: 25px; font-weight: bold; font-size: 1.4rem; color: #1e293b;\">قائمات المترشّحين المقبولين أوليّا لكافة الخطط (عنوان سنة 2024):</p>\n          <ul style=\"list-style: none; padding: 0;\">\n            <li style=\"margin-bottom:12px; padding: 15px; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0; border-right: 4px solid #0055a4; display: flex; justify-content: space-between; align-items: center;\"><span>مهندس أوّل - تطوير البرمجيات وتطبيقات إعلامية</span> <a href=\"/documents/docs_ingdev.pdf\" style=\"color:#0055a4; font-weight:bold; text-decoration:none; border-bottom: 2px solid transparent;\">أنقر هنا</a></li>\n            <li style=\"margin-bottom:12px; padding: 15px; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0; border-right: 4px solid #0055a4; display: flex; justify-content: space-between; align-items: center;\"><span>مهندس أوّل - نظم وشبكات وسلامة معلوماتية</span> <a href=\"/documents/docs_ingsys.pdf\" style=\"color:#0055a4; font-weight:bold; text-decoration:none; border-bottom: 2px solid transparent;\">أنقر هنا</a></li>\n            <li style=\"margin-bottom:12px; padding: 15px; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0; border-right: 4px solid #0055a4; display: flex; justify-content: space-between; align-items: center;\"><span>متصرّف - إختصاص محاسبة</span> <a href=\"/documents/docs_techgest.pdf\" style=\"color:#0055a4; font-weight:bold; text-decoration:none; border-bottom: 2px solid transparent;\">أنقر هنا</a></li>\n            <li style=\"margin-bottom:12px; padding: 15px; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0; border-right: 4px solid #0055a4; display: flex; justify-content: space-between; align-items: center;\"><span>فنّي في التّصرف - في مجال إقتصاد وتصرف</span> <a href=\"/documents/docs_techgest.pdf\" style=\"color:#0055a4; font-weight:bold; text-decoration:none; border-bottom: 2px solid transparent;\">أنقر هنا</a></li>\n            <li style=\"margin-bottom:12px; padding: 15px; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0; border-right: 4px solid #0055a4; display: flex; justify-content: space-between; align-items: center;\"><span>تقني - في مجال علوم إعلامية</span> <a href=\"/documents/docs_techinfo.pdf\" style=\"color:#0055a4; font-weight:bold; text-decoration:none; border-bottom: 2px solid transparent;\">أنقر هنا</a></li>\n            <li style=\"margin-bottom:12px; padding: 15px; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0; border-right: 4px solid #0055a4; display: flex; justify-content: space-between; align-items: center;\"><span>تقني - صيانة المعدات الكهربائية والتكييف</span> <a href=\"/documents/docs_techelec.pdf\" style=\"color:#0055a4; font-weight:bold; text-decoration:none; border-bottom: 2px solid transparent;\">أنقر هنا</a></li>\n            <li style=\"margin-bottom:12px; padding: 15px; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0; border-right: 4px solid #0055a4; display: flex; justify-content: space-between; align-items: center;\"><span>عون خدمات صنف 02 - سائق</span> <a href=\"/documents/docs_Chauf.pdf\" style=\"color:#0055a4; font-weight:bold; text-decoration:none; border-bottom: 2px solid transparent;\">أنقر هنا</a></li>\n            <li style=\"margin-bottom:12px; padding: 15px; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0; border-right: 4px solid #0055a4; display: flex; justify-content: space-between; align-items: center;\"><span>Personnel Administratif - الإطارات الإدارية</span> <a href=\"/documents/docs_admin.pdf\" style=\"color:#0055a4; font-weight:bold; text-decoration:none; border-bottom: 2px solid transparent;\">أنقر هنا</a></li>\n          </ul>\n          <div style=\"margin-top: 30px; padding: 20px; background: #fef2f2; border-radius: 12px; border: 1px solid #fee2e2; color: #991b1b; font-size: 0.95rem;\">\n            أخر أجل لقبول الطّعون عبر البريد الإلكتروني (concours2024@cni.tn) هو <strong>10 أفريل 2026</strong>.\n          </div>\n        </div>\n      ",
+        "en": "In accordance with the notice published on November 7, 2025, regarding the opening of an external recruitment competition for the year 2024, and following the completion of the candidate preselection phase, the National Information Center is publishing the lists of preselected candidates who will be invited (at a later date) to submit their hard-copy applications by the specified deadlines, as indicated in the lists below.\n\nAs for complaints from competition participants whose names do not appear in the lists below, they may be sent by email to concours2024@cni.tn or submitted to the central office of the National Information Center at the following address: 17, avenue Hassan Ben Chaabane, El Omran 1005, Tunis. The deadline for accepting appeals is April 10, 2026.\n\nBelow are the lists of pre-selected candidates who will be invited to submit their hard-copy applications:\n\n<div style=\"font-family: sans-serif; color: #334155;\">\n  <p style=\"margin-bottom: 25px; font-weight: bold; font-size: 1.2rem; color: #1a365d; border-left: 5px solid #0055a4; padding-left: 15px;\">\n    Lists of candidates admitted to the exams (2024 Session):\n  </p>\n  <ul style=\"list-style: none; padding: 0;\">\n    <li style=\"margin-bottom:12px; padding: 15px; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0; border-left: 4px solid #0055a4; display: flex; justify-content: space-between; align-items: center;\">\n      <span>Lead Software Engineer</span>\n      <a href=\"/documents/docs_ingdev.pdf\" style=\"color:#0055a4; font-weight:bold; text-decoration:none;\">Click here</a>\n    </li>\n    <li style=\"margin-bottom:12px; padding: 15px; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0; border-left: 4px solid #0055a4; display: flex; justify-content: space-between; align-items: center;\">\n      <span>Lead Systems & Network Engineer</span>\n      <a href=\"/documents/docs_ingsys.pdf\" style=\"color:#0055a4; font-weight:bold; text-decoration:none;\">Click here</a>\n    </li>\n  </ul>\n</div>\n"
+      },
+      "pdfFiles": [
+        {
+          "title": {
+            "fr": "Ingénieur Principal - Développement",
+            "ar": "",
+            "en": ""
+          },
+          "url": "/documents/1777499793684.pdf"
+        },
+        {
+          "title": {
+            "fr": "Ingénieur Principal - Systèmes & Réseaux",
+            "ar": "",
+            "en": ""
+          },
+          "url": "/documents/1777499809150.pdf"
+        },
+        {
+          "title": {
+            "fr": "Administrateur - Comptabilité",
+            "ar": "",
+            "en": ""
+          },
+          "url": "/documents/1777499836511.pdf"
+        },
+        {
+          "title": {
+            "fr": "Technicien de Gestion",
+            "ar": "",
+            "en": ""
+          },
+          "url": "/documents/1777499945100.pdf"
+        },
+        {
+          "title": {
+            "fr": "Technicien en Informatique",
+            "ar": "",
+            "en": ""
+          },
+          "url": "/documents/1777499959823.pdf"
+        },
+        {
+          "title": {
+            "fr": "Technicien Maintenance (Élec/Clim)",
+            "ar": "",
+            "en": ""
+          },
+          "url": "/documents/1777499978843.pdf"
+        },
+        {
+          "title": {
+            "fr": "Chauffeur (Catégorie 02)",
+            "ar": "",
+            "en": ""
+          },
+          "url": "/documents/1777500025672.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gitex-africa",
+      "title": {
+        "fr": "My CV",
+        "ar": "دعوة للترشح لاختيار تسع شركات ناشئة تونسية للمشاركة في معرض جيتكس أفريقيا مراكش 2026",
+        "en": "SELECTION OF NINE TUNISIAN STARTUPS FOR GITEX AFRICA MARRAKECH 2026"
+      },
+      "date": "24/02/2026",
+      "imageUrl": "/assets/images/news/1777313729661.png",
+      "summary": {
+        "fr": "Le Ministère des Technologies de la Communication lance un appel à candidatures pour sélectionner 9 startups tunisiennes.",
+        "ar": "تطلق وزارة تكنولوجيات الاتصال دعوة للترشح لاختيار تسع شركات ناشئة تونسية.",
+        "en": "The Ministry of Communication Technologies launches a call for applications to select 9 Tunisian startups."
+      },
+      "content": {
+        "fr": "\n: Pour consulter la liste des documents composant le dossier papier conformément au plan \nIngénieur principal en développement de logiciels : cliquez ici\nIngénieur principal en systèmes, réseaux et sécurité informatique, cliquez ici\nGestionnaire spécialisé en comptabilité, cliquez ici\nTechnicien de maintenance des équipements électriques et de climatisation, cliquez ici\nTechnicien en informatique, cliquez ici\nTechnicien en gestion, cliquez ici\nAgent de services de catégorie 02 - Chauffeur, cliquez ici\n\n",
+        "ar": "\n: للاطلاع على قائمة الوثائق المكونة للملف الورقي حسب الخطة \nمهندس أوّلتطوير البرمجيات أنقر هنا\nمهندس أوّلنظم وشبكات وسلامة معلوماتية أنقر هنا\nمتصرف إختصاص محاسبة أنقر هنا\nتقني صيانة معدات كهربائية وتكييف أنقر هنا\nتقني إعلاميّة أنقر هنا\nفنّي في التّصرف أنقر هنا\nعون خدمات صنف 02 - سائق أنقر هنا\n\n\n",
+        "en": "The Ministry of Communication Technologies launches a call for applications."
+      }
+    }
+  ],
+  "pageContent": {
+    "dynamic-cqm36hvqa": [
+      {
+        "id": "93o6wo66n",
+        "type": "title",
+        "title": {
+          "fr": "ghm,n.-.kjhgfdsfgkjhg",
+          "ar": "",
+          "en": ""
+        },
+        "subtitle": {
+          "fr": "asdfghjkljhfdbmv,hjmnbv",
+          "ar": "",
+          "en": ""
+        },
+        "content": {
+          "fr": "a<sdfghjköljhgfdg,.h,mnbv",
+          "ar": "",
+          "en": ""
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "about": [
+      {
+        "id": "b9apfsxxp",
+        "type": "title",
+        "title": {
+          "fr": "Présentation du CNI",
+          "ar": "",
+          "en": ""
+        },
+        "subtitle": {
+          "fr": "Présentation du CNI",
+          "ar": "",
+          "en": ""
+        },
+        "content": {
+          "fr": "Créé le 30 décembre 1975, le Centre National de l'Informatique (CNI) est un établissement public tunisien à caractère non administratif, doté de la personnalité civile et de l'autonomie financière, placé sous la tutelle du Ministère des Technologies de la Communication et certifié ISO 9001 version 2015. En tant que principal appui aux structures publiques pour la réalisation et l'exploitation de leurs systèmes d'information, le CNI déploie une expertise complète couvrant la maîtrise d'ouvrage déléguée, le conseil en stratégie et sécurité, le développement et la maintenance de solutions, l'hébergement de serveurs et de données, ainsi que la garantie de la continuité d'activité via des services de backup. L'organisme assure également le déploiement des applications et l'accompagnement des utilisateurs, tout en proposant une offre de formation et de certification visant à renforcer les compétences numériques au sein de l'administration.",
+          "ar": "",
+          "en": ""
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      },
+      {
+        "id": "2qg94lr8q",
+        "type": "title",
+        "title": {
+          "fr": "Historique",
+          "ar": "",
+          "en": ""
+        },
+        "subtitle": {
+          "fr": "Historique",
+          "ar": "",
+          "en": ""
+        },
+        "content": {
+          "fr": "Le Centre National de l'Informatique (CNI) a été créé le 30 décembre 1975 par la Loi n° 75-83 (articles 35 à 42) en tant qu'Établissement Public à caractère Industriel et Commercial (EPIC), avant d'être reclassé Établissement Public à caractère Non Administratif (EPNA) en 1997. Ses missions, formalisées par le décret n° 2007-1359 du 4 juin 2007, couvrent l'infogérance des systèmes nationaux, le déploiement de l'e-Administration, la maîtrise d'ouvrage, la définition de normes techniques, l'assistance aux utilisateurs, la réalisation d'études stratégiques et d'audits, ainsi que la formation en TIC au profit de l'Administration. Historiquement, le CNI a joué un rôle central dans la planification du secteur informatique tunisien via les Plans Nationaux Informatiques (PNI), la rationalisation des acquisitions informatiques publiques (circulaires de 1977, 1981, 1985) et le suivi des procédures d'agrément des projets. Parallèlement, il a développé une expertise en formation, avec le transfert en 1978 de la section informaticiens de l'ENA et l'institution en 1992 d'un cycle d'initiation au travail administratif. Depuis 2007, le CNI a vu ses responsabilités élargies pour répondre aux enjeux de la e-Gouvernance : gestion du RNIA et de l'Intranet gouvernemental, rôle de Fournisseur de Services Internet (FSI) de l'Administration, garantie de la continuité des applications nationales via son centre de backup, et offre de formation certifiante en TIC pour les agents de l'État.",
+          "ar": "",
+          "en": ""
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      },
+      {
+        "id": "q09nko2do",
+        "type": "title",
+        "title": {
+          "fr": "Ressources",
+          "ar": "",
+          "en": ""
+        },
+        "subtitle": {
+          "fr": "Ressources",
+          "ar": "",
+          "en": ""
+        },
+        "content": {
+          "fr": "Le Centre National de l'Informatique (CNI) s'appuie sur un capital humain qualifié et polyvalent de 232 agents et cadres — ingénieurs, experts, consultants, concepteurs, développeurs et techniciens spécialisés — disposant d'une solide expérience en études, développement, maintenance, sécurité, exploitation et formation, ainsi que d'une maîtrise approfondie de la maîtrise d'ouvrage et des outils récents des Technologies de l'Information et de la Communication, avec des certifications reconnues (PMP, ITIL Foundation, Java, sécurité, réseaux, audit qualité). Sur le plan matériel, le CNI met à disposition un centre d'hébergement et de traitement de l'information doté de près de 50 serveurs et d'un système de stockage gérant environ 30 bases de données, interconnecté à quelque 4 500 postes de travail répartis au sein de l'administration centrale et régionale ; il opère également un Centre de Backup National situé hors du Grand Tunis pour assurer la sécurisation et la continuité des applications stratégiques de l'État. Complétant ce dispositif, le CNI dispose d'un centre de formation et de recyclage proposant des cycles sur les applications nationales et l'administration électronique, d'un amphithéâtre de 200 places, d'une bibliothèque spécialisée en informatique offrant services de prêt et accès Internet, ainsi que d'un centre de services dédié à l'accompagnement et à l'écoute des clients.",
+          "ar": "",
+          "en": ""
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "presentation": [
+      {
+        "id": "hs65hquo4",
+        "type": "title",
+        "title": {
+          "fr": "Présentation du CNI",
+          "ar": "تقديم المعهد الوطني للمعلومات",
+          "en": "Introduction to the CNI"
+        },
+        "subtitle": {
+          "fr": "Présentation du CNI",
+          "ar": "تقديم المعهد الوطني للمعلومات",
+          "en": "Introduction to the CNI"
+        },
+        "content": {
+          "fr": "Créé le 30 décembre 1975, le Centre National de l'Informatique (CNI) est un établissement public tunisien à caractère non administratif, doté de la personnalité civile et de l'autonomie financière, placé sous la tutelle du Ministère des Technologies de la Communication et certifié ISO 9001 version 2015. En tant que principal appui aux structures publiques pour la réalisation et l'exploitation de leurs systèmes d'information, le CNI déploie une expertise complète couvrant la maîtrise d'ouvrage déléguée, le conseil en stratégie et sécurité, le développement et la maintenance de solutions, l'hébergement de serveurs et de données, ainsi que la garantie de la continuité d'activité via des services de backup. L'organisme assure également le déploiement des applications et l'accompagnement des utilisateurs, tout en proposant une offre de formation et de certification visant à renforcer les compétences numériques au sein de l'administration.",
+          "ar": "تأسس المركز الوطني للمعلوماتية (CNI) في 30 ديسمبر 1975، وهو مؤسسة عامة تونسية ذات طابع غير إداري، تتمتع بالشخصية المدنية والاستقلال المالي، وتخضع لإشراف وزارة تكنولوجيات الاتصال، كما أنها حاصلة على شهادة ISO 9001 إصدار 2015. وباعتباره الداعم الرئيسي للهيئات العامة في إنشاء وتشغيل أنظمة المعلومات الخاصة بها، يقدم المركز خبرة شاملة تشمل إدارة المشاريع المفوضة، والاستشارات في مجال الاستراتيجية والأمن، وتطوير الحلول وصيانتها، واستضافة الخوادم والبيانات، فضلاً عن ضمان استمرارية العمل من خلال خدمات النسخ الاحتياطي. كما تضمن المؤسسة نشر التطبيقات وتقديم الدعم للمستخدمين، مع تقديم عروض للتدريب والاعتماد تهدف إلى تعزيز الكفاءات الرقمية داخل الإدارة.\n\n",
+          "en": "Established on December 30, 1975, the National Information Technology Center (CNI) is a Tunisian public institution of a non-administrative nature, endowed with legal personality and financial autonomy, operating under the supervision of the Ministry of Communication Technologies and certified to ISO 9001:2015. As the primary support for public institutions in the development and operation of their information systems, the CNI offers comprehensive expertise covering delegated project management, strategy and security consulting, solution development and maintenance, server and data hosting, as well as business continuity assurance through backup services. The organization also handles application deployment and user support, while offering training and certification programs designed to strengthen digital skills within the government.\n\n"
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "history": [
+      {
+        "id": "w7izhse5a",
+        "type": "title",
+        "title": {
+          "fr": " Historique ",
+          "ar": " التاريخ ",
+          "en": " Date "
+        },
+        "subtitle": {
+          "fr": " Historique ",
+          "ar": " التاريخ ",
+          "en": " Date "
+        },
+        "content": {
+          "fr": "Le Centre National de l'Informatique (CNI) a été créé le 30 décembre 1975 par la Loi n° 75-83 (articles 35 à 42) en tant qu'Établissement Public à caractère Industriel et Commercial (EPIC), avant d'être reclassé Établissement Public à caractère Non Administratif (EPNA) en 1997. Ses missions, formalisées par le décret n° 2007-1359 du 4 juin 2007, couvrent l'infogérance des systèmes nationaux, le déploiement de l'e-Administration, la maîtrise d'ouvrage, la définition de normes techniques, l'assistance aux utilisateurs, la réalisation d'études stratégiques et d'audits, ainsi que la formation en TIC au profit de l'Administration. Historiquement, le CNI a joué un rôle central dans la planification du secteur informatique tunisien via les Plans Nationaux Informatiques (PNI), la rationalisation des acquisitions informatiques publiques (circulaires de 1977, 1981, 1985) et le suivi des procédures d'agrément des projets. Parallèlement, il a développé une expertise en formation, avec le transfert en 1978 de la section informaticiens de l'ENA et l'institution en 1992 d'un cycle d'initiation au travail administratif. Depuis 2007, le CNI a vu ses responsabilités élargies pour répondre aux enjeux de la e-Gouvernance : gestion du RNIA et de l'Intranet gouvernemental, rôle de Fournisseur de Services Internet (FSI) de l'Administration, garantie de la continuité des applications nationales via son centre de backup, et offre de formation certifiante en TIC pour les agents de l'État.",
+          "ar": "تأسس المركز الوطني للمعلوماتية (CNI) في 30 ديسمبر 1975 بموجب القانون رقم 75-83 (المواد من 35 إلى 42) باعتباره مؤسسة عامة ذات طابع صناعي وتجاري (EPIC)، قبل أن يُصنف من جديد كمؤسسة عامة ذات طابع غير إداري (EPNA) في عام 1997. وتشمل مهامه، التي تم تحديدها بموجب المرسوم رقم 2007-1359 المؤرخ 4 يونيو 2007، إدارة النظم الوطنية، ونشر الإدارة الإلكترونية، والإشراف على المشاريع، ووضع المعايير الفنية، وتقديم المساعدة للمستخدمين، إجراء الدراسات الاستراتيجية والتدقيق، بالإضافة إلى التدريب في مجال تكنولوجيا المعلومات والاتصالات لصالح الإدارة. تاريخياً، لعب المركز الوطني للمعلومات دوراً مركزياً في تخطيط قطاع تكنولوجيا المعلومات التونسي من خلال الخطط الوطنية للمعلوماتية (PNI)، وترشيد المشتريات العامة في مجال تكنولوجيا المعلومات (التعميمات الصادرة في أعوام 1977 و1981 و1985) ومتابعة إجراءات الموافقة على المشاريع. وبالتوازي مع ذلك، طور المعهد خبرة في مجال التدريب، مع نقل قسم علماء الحاسوب من المدرسة الوطنية للإدارة (ENA) في عام 1978 وإنشاء دورة تدريبية تمهيدية للعمل الإداري في عام 1992. منذ عام 2007، اتسعت نطاق مسؤوليات المعهد الوطني للمعلوماتية (CNI) لمواجهة تحديات الحوكمة الإلكترونية: إدارة الشبكة الوطنية للمعلوماتية الإدارية (RNIA) والإنترانت الحكومي، ودور مزود خدمات الإنترنت (FSI) للإدارة، وضمان استمرارية التطبيقات الوطنية عبر مركز النسخ الاحتياطي التابع له، وتقديم تدريب معتمد في تكنولوجيا المعلومات والاتصالات لموظفي الدولة.",
+          "en": "The National Center for Information Technology (CNI) was established on December 30, 1975, by Law No. 75-83 (Articles 35–42) as a Public Industrial and Commercial Institution (EPIC), before being reclassified as a Non-Administrative Public Institution (EPNA) in 1997. Its missions, formalized by Decree No. 2007-1359 of June 4, 2007, include the management of national systems, the deployment of e-Government, project management, the definition of technical standards, user support, the conduct of strategic studies and audits, as well as ICT training for the government. Historically, the CNI has played a central role in planning Tunisia’s IT sector through the National IT Plans (PNI), the rationalization of public IT procurement (circulars of 1977, 1981, 1985), and the oversight of project approval procedures. At the same time, it developed expertise in training, with the transfer in 1978 of the computer science section from the ENA and the establishment in 1992 of an introductory course in administrative work. Since 2007, the CNI has seen its responsibilities expanded to address the challenges of e-Governance: management of the RNIA and the government intranet, serving as the government’s Internet Service Provider (ISP), ensuring the continuity of national applications through its backup center, and offering certified ICT training for government employees."
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "resources": [
+      {
+        "id": "lug94tbz2",
+        "type": "title",
+        "title": {
+          "fr": "Ressources",
+          "ar": "الموارد",
+          "en": "Ressources"
+        },
+        "subtitle": {
+          "fr": "Ressources",
+          "ar": "الموارد",
+          "en": "Ressources"
+        },
+        "content": {
+          "fr": "Le Centre National de l'Informatique (CNI) s'appuie sur un capital humain qualifié et polyvalent de 232 agents et cadres — ingénieurs, experts, consultants, concepteurs, développeurs et techniciens spécialisés — disposant d'une solide expérience en études, développement, maintenance, sécurité, exploitation et formation, ainsi que d'une maîtrise approfondie de la maîtrise d'ouvrage et des outils récents des Technologies de l'Information et de la Communication, avec des certifications reconnues (PMP, ITIL Foundation, Java, sécurité, réseaux, audit qualité). Sur le plan matériel, le CNI met à disposition un centre d'hébergement et de traitement de l'information doté de près de 50 serveurs et d'un système de stockage gérant environ 30 bases de données, interconnecté à quelque 4 500 postes de travail répartis au sein de l'administration centrale et régionale ; il opère également un Centre de Backup National situé hors du Grand Tunis pour assurer la sécurisation et la continuité des applications stratégiques de l'État. Complétant ce dispositif, le CNI dispose d'un centre de formation et de recyclage proposant des cycles sur les applications nationales et l'administration électronique, d'un amphithéâtre de 200 places, d'une bibliothèque spécialisée en informatique offrant services de prêt et accès Internet, ainsi que d'un centre de services dédié à l'accompagnement et à l'écoute des clients.",
+          "ar": "يعتمد المركز الوطني لتكنولوجيا المعلومات (CNI) على قوة عاملة ماهرة ومتعددة المهارات تضم 232 موظفًا ومديرًا — بما في ذلك مهندسون وخبراء ومستشارون ومصممون ومطورون وفنيون متخصصون — يتمتعون بخبرة واسعة في مجالات البحث والتطوير والصيانة والأمن والعمليات والتدريب، فضلاً عن خبرة متعمقة في إدارة المشاريع وأحدث أدوات تكنولوجيا المعلومات والاتصالات، مع حصولهم على شهادات معترف بها (PMP، ITIL Foundation، Java، والأمن، والشبكات، ومراجعة الجودة). وعلى صعيد الأجهزة، يوفر المركز الوطني لتكنولوجيا المعلومات مركز بيانات مجهزًا بنحو 50 خادمًا ونظام تخزين يدير حوالي 30 قاعدة بيانات، مترابطًا مع حوالي 4500 محطة عمل موزعة في جميع أنحاء المكاتب الحكومية المركزية والإقليمية؛ كما يدير المركز الوطني لتكنولوجيا المعلومات مركزًا وطنيًا للنسخ الاحتياطي يقع خارج منطقة تونس الكبرى لضمان أمن واستمرارية التطبيقات الاستراتيجية للحكومة. ولتكملة هذه البنية التحتية، تمتلك CNI مركزاً للتدريب وإعادة التدريب يقدم دورات حول التطبيقات الوطنية والحكومة الإلكترونية، وقاعة محاضرات تتسع لـ 200 مقعد، ومكتبة متخصصة في تكنولوجيا المعلومات توفر خدمات الإعارة والوصول إلى الإنترنت، بالإضافة إلى مركز خدمة مخصص لدعم ومساعدة العملاء.",
+          "en": "The National Center for Information Technology (CNI) relies on a skilled and versatile workforce of 232 staff members and managers—including engineers, experts, consultants, designers, developers, and specialized technicians—who possess extensive experience in research, development, maintenance, security, operations, and training, as well as in-depth expertise in project management and the latest Information and Communication Technology tools, with recognized certifications (PMP, ITIL Foundation, Java, security, networks, quality audit). In terms of hardware, the CNI provides a data center equipped with nearly 50 servers and a storage system managing approximately 30 databases, interconnected with some 4,500 workstations distributed throughout central and regional government offices; It also operates a National Backup Center located outside Greater Tunis to ensure the security and continuity of the government’s strategic applications. To complement this infrastructure, the CNI has a training and retraining center offering courses on national applications and e-government, a 200-seat lecture hall, a specialized IT library providing lending services and Internet access, as well as a service center dedicated to supporting and assisting clients."
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "references": [
+      {
+        "id": "gpa829dks",
+        "type": "title",
+        "title": {
+          "fr": "Références",
+          "ar": "المراجع",
+          "en": "Références"
+        },
+        "subtitle": {
+          "fr": "Références",
+          "ar": "المراجع",
+          "en": "Références"
+        },
+        "content": {
+          "fr": "Sur le plan national, le Centre National de l'Informatique (CNI) a joué un rôle structurant en réalisant les schémas directeurs informatiques de la plupart des départements ministériels, établissements publics et entreprises stratégiques (CNSS, ONTT, MAE, AFT, etc.), en pilotant leur mise en œuvre, et en accompagnant la modernisation de l'administration via le déploiement du Réseau National Inter-Administratif (RNIA). Il a également développé des applications nationales et sectorielles essentielles, mis en place des services d'échange de données entre systèmes clés (Madania-CNSS, INS, CNRPS), assuré le backup national des applications stratégiques de l'État, participé à l'appui technique des processus électoraux de 2011 et 2014, et organisé de nombreux cycles de formation et séminaires d'expertise au profit des acteurs publics. Sur le plan international, le CNI exporte son savoir-faire en formation vers plusieurs pays européens et africains, collabore avec la Commission Européenne sur des projets euro-méditerranéens tels que MED-IST, JOIN-MED, MOSAIC et MED-DIALOGUE, et entretient un partenariat avec la SAA Italie pour la formation en e-commerce, tout en contribuant activement à l'organisation de manifestations internationales dédiées aux technologies de l'information et à la gouvernance numérique.",
+          "ar": "على الصعيد الوطني، لعب المركز الوطني للمعلوماتية (CNI) دورًا أساسيًّا في وضع الخطط التوجيهية للمعلوماتية لمعظم الوزارات والمؤسسات العامة والشركات الاستراتيجية (CNSS، ONTT، MAE، AFT، وغيرها)، وتوجيه تنفيذها، ودعم تحديث الإدارة من خلال نشر الشبكة الوطنية المشتركة بين الإدارات (RNIA). كما طور المركز تطبيقات وطنية وقطاعية أساسية، وأنشأ خدمات لتبادل البيانات بين الأنظمة الرئيسية (Madania-CNSS، INS، CNRPS)، ووفر النسخ الاحتياطي الوطني للتطبيقات الاستراتيجية للدولة، وشارك في تقديم الدعم الفني لعمليات الانتخابات في عامي 2011 و2014، ونظم العديد من الدورات التدريبية والندوات المتخصصة لصالح الجهات الفاعلة العامة. على الصعيد الدولي، يصدر المركز الوطني للمعلومات (CNI) خبرته في مجال التدريب إلى العديد من البلدان الأوروبية والأفريقية، ويتعاون مع المفوضية الأوروبية في مشاريع أوروبية-متوسطية مثل MED-IST، JOIN-MED، MOSAIC و MED-DIALOGUE، ويحافظ على شراكة مع SAA إيطاليا للتدريب في مجال التجارة الإلكترونية، مع المساهمة بنشاط في تنظيم فعاليات دولية مخصصة لتكنولوجيا المعلومات والحكم الرقمي.",
+          "en": "At the national level, the National Information Technology Center (CNI) has played a pivotal role by developing IT master plans for most ministerial departments, public institutions, and strategic enterprises (CNSS, ONTT, MAE, AFT, etc.), overseeing their implementation, and supporting the modernization of the administration through the deployment of the National Inter-Administrative Network (RNIA). It has also developed essential national and sector-specific applications, established data exchange services between key systems (Madania-CNSS, INS, CNRPS), provided national backup for the government’s strategic applications, contributed to the technical support for the 2011 and 2014 electoral processes, and organized numerous training sessions and expert seminars for public sector stakeholders. Internationally, the CNI exports its training expertise to several European and African countries, collaborates with the European Commission on Euro-Mediterranean projects such as MED-IST, JOIN-MED, MOSAIC, and MED-DIALOGUE, and maintains a partnership with SAA Italy for e-commerce training, while actively contributing to the organization of international events dedicated to information technology and digital governance."
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "dynamic-znr3w10ib": [
+      {
+        "id": "tc7supvlk",
+        "type": "title",
+        "title": {
+          "fr": "afsdghvj,nbcxfcvmjhnbv",
+          "ar": "",
+          "en": ""
+        },
+        "subtitle": {
+          "fr": "sfdghj,gjhvhcgxfdcmhjn",
+          "ar": "",
+          "en": ""
+        },
+        "content": {
+          "fr": "yrhtgnb.jbhcgvmjnbvccmnbv",
+          "ar": "",
+          "en": ""
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "international": [
+      {
+        "id": "5znqvfzw6",
+        "type": "title",
+        "title": {
+          "fr": "Internationale",
+          "ar": "",
+          "en": ""
+        },
+        "subtitle": {
+          "fr": " Acceuil / Internationale",
+          "ar": "",
+          "en": ""
+        },
+        "content": {
+          "fr": "Le livre portant sur la Cartographie des Centres de Ressources Tunisiens\n\n Exportation de services dans le domaine de la formation et dans quelques pays européens et africains.\n\n Plusieurs projets ont été réalisés dans le cadre de la coopération internationale avec la Commission Européenne tels que :\n\n  les projets euro-méditerranéen \" MED-IST\" et \"JOIN-MED \", et actuellement le  CNI est partenaire dans deux projets :\n\n - Le projet MOSAIC (http://www.mosaic-med.eu) est une initiative financée par la Commission Européenne visant à améliorer la coopération en Recherche Industrielle et Scientifique entre les Pays Partenaires Méditerranéens (PPM) et l’Union Européenne (UE) dans le domaine des Technologies de l’Information et de la Communication (TIC). Il consiste en la mise en place de deux plateformes technologiques, l’une au Maghreb regroupant le Maroc, l’Algérie, la Tunisie et la Lybie et l’autre au Mashriq regroupant la Jordanie, l’Egypte, le Liban, la Syrie et la Palestine, à l’instar des plateformes technologiques européennes, comme BDVA (http://www.bdva.eu), NESSI (http://www.nessi-europe.com), NEM (www.nem-initiative.com), etc.\n\nCe projet à pour objectif de promouvoir des projets collaboratifs et des partenariats public-privés qui tiennent compte des besoins et priorités de l’industrie en matière de recherche, de développement et d'innovation dans le secteur des TIC, et de  favoriser l’émergence de projets au Maghreb avec des partenaires européens.\n\n - Le projet MED-DIALOGUE est un projet qui place un intérêt particulier sur le programme de recherche et d'innovation Horizon 2020 dans le domaine des TIC, vise à soutenir le dialogue entre l'UE et les pays partenaires méditerranéens (MPC).\n\nCe projet a pour objectif de sensibiliser aux appels à proposition du programme Horizon 2020 et de former les spécialistes en TIC  à élaborer des propositions  et de trouver des partenaires en vue d'accroître leur participation à ce programme.\n\n Le CNI est partenaire aussi de la SAA Italie ( Scuola in Amministrazione Aziendale e d’amministrazione pubblica ) pour la formation en e-commerce pour le compte du Ministère du Commerce et de l'Artisanat.",
+          "ar": "",
+          "en": ""
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "consulting": [
+      {
+        "id": "qaqnqaobe",
+        "type": "title",
+        "title": {
+          "fr": "Etudes et conseil",
+          "ar": "الدراسات والاستشارات",
+          "en": "Research and Consulting"
+        },
+        "subtitle": {
+          "fr": "Etudes et conseil",
+          "ar": "الدراسات والاستشارات",
+          "en": "Research and Consulting"
+        },
+        "content": {
+          "fr": "🔹 Le volet Déploiement, structuré autour de trois ateliers :\nApplications nationales : INSAF, ADEB, RACHED, SIGER, AMEN\nApplications communes à l'administration (SDICA) : MANKOULET, MAKHZOUN, SYGEC, suivi des entreprises sous-tutelle, GESPARC\nApplications locales (gouvernorats, municipalités, délégations) : MADANIA, GRB, Taxe locative, IGEBI, suivi des marchés et projets\n🔹 Le volet Assistance, via un centre de services couvrant :\nHébergement et exploitation des applications\nGestion des réseaux\nFormation et accompagnement\nSupport à l'utilisation des applications\nActivités commerciales et réalisation de projets\n🔹 Le cadre de référence du manuel des procédures :\nNorme ISO 9001:2008 pour la qualité\nRéférentiel ITIL V3 pour la gestion des services IT",
+          "ar": "🔹 الجزء الخاص بالنشر، الذي يتألف من ثلاث ورش عمل:\nالتطبيقات الوطنية: INSAF، ADEB، RACHED، SIGER، AMEN\nالتطبيقات المشتركة في الإدارة (SDICA): MANKOULET، MAKHZOUN، SYGEC، متابعة الشركات الخاضعة للإشراف، GESPARC\nالتطبيقات المحلية (المحافظات، البلديات، الوفود): MADANIA، GRB، ضريبة الإيجار، IGEBI، متابعة العقود والمشاريع\n🔹 جانب الدعم، عبر مركز خدمات يغطي:\nاستضافة وتشغيل التطبيقات\nإدارة الشبكات\nالتدريب والمرافقة\nالدعم في استخدام التطبيقات\nالأنشطة التجارية وتنفيذ المشاريع\n🔹 الإطار المرجعي لدليل الإجراءات:\nمعيار ISO 9001:2008 للجودة\nمرجع ITIL V3 لإدارة خدمات تكنولوجيا المعلومات",
+          "en": "🔹 The Deployment component, organized into three workshops:\nNational applications: INSAF, ADEB, RACHED, SIGER, AMEN\nApplications common to the administration (SDICA): MANKOULET, MAKHZOUN, SYGEC, monitoring of supervised enterprises, GESPARC\nLocal applications (governorates, municipalities, delegations): MADANIA, GRB, Rental Tax, IGEBI, monitoring of contracts and projects\n🔹 The Support component, via a service center covering:\nApplication hosting and operation\nNetwork management\nTraining and guidance\nApplication user support\nCommercial activities and project implementation\n🔹 The reference framework for the procedures manual:\nISO 9001:2008 standard for quality\nITIL V3 framework for IT service management"
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "project-management": [
+      {
+        "id": "jnlujlqi9",
+        "type": "title",
+        "title": {
+          "fr": "Documents",
+          "ar": "المستندات",
+          "en": "Documents"
+        },
+        "subtitle": {
+          "fr": "Maitrises d’ouvrage ",
+          "ar": "الجهات المانحة ",
+          "en": "Project Owners "
+        },
+        "content": {
+          "fr": "Maîtrise d’ouvrage déléguée et Pilotage de projet :\n\nle CNI prend en charge la totalité de la réalisation du projet  selon les dispositions réglementant la  MOA\n\nAssistance à maîtrise d’ouvrage :\n\nle CNI assiste  le client pour  la réalisation du projet selon les termes contractuels",
+          "ar": "الإدارة المفوضة للمشروع وتوجيهه:\n\nيتولى CNI مسؤولية تنفيذ المشروع بالكامل وفقًا للأحكام التي تنظم إدارة المشروع\n\nالمساعدة في إدارة المشروع:\n\nيقدم CNI المساعدة للعميل في تنفيذ المشروع وفقًا للشروط التعاقدية",
+          "en": "Delegated Project Management and Project Oversight:\n\nCNI assumes full responsibility for the project’s execution in accordance with the regulations governing project management\n\nProject Management Support:\n\nCNI assists the client with the project’s execution in accordance with the terms of the contract"
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "development": [
+      {
+        "id": "z59lev6il",
+        "type": "title",
+        "title": {
+          "fr": "Développement",
+          "ar": "التطوير",
+          "en": "Développement"
+        },
+        "subtitle": {
+          "fr": "Développement",
+          "ar": "التطوير",
+          "en": "Développement"
+        },
+        "content": {
+          "fr": "Le CNI assure le développement  de projets avec des e services ou m services   par ses propres moyens ou en partenariat sur des environnements multiples open source ou propriétaires.\n\nIl dispose de  compétences  certifiées OS,  SGBD et outils de développement , CMS :\n\n open source (Java , PHP, Drupal, Liferay, My SQL , PostGres SQL)\n\n   Microsoft : Dot Net, Sharepoint   SQL Server ,..\n\n   ORACLE, ",
+          "ar": "يضمن المركز الوطني للمعلومات (CNI) تطوير المشاريع التي تتضمن خدمات إلكترونية أو خدمات متنقلة، سواء بموارده الخاصة أو من خلال شراكات، وذلك في بيئات متنوعة سواء كانت مفتوحة المصدر أو مملوكة.\n\nويتمتع المركز بمهارات معتمدة في أنظمة التشغيل (OS) وأنظمة إدارة قواعد البيانات (SGBD) وأدوات التطوير وأنظمة إدارة المحتوى (CMS):\n\nمفتوحة المصدر (Java، PHP، Drupal، Liferay، MySQL، PostgreSQL)\n\n   Microsoft: Dot Net، Sharepoint، SQL Server،...\n\nORACLE، ",
+          "en": "The CNI develops projects involving e-services or m-services either independently or in partnership, across a variety of open-source and proprietary environments.\n\nIt possesses certified expertise in operating systems, database management systems, development tools, and content management systems (CMS):\n\nOpen-source (Java, PHP, Drupal, Liferay, MySQL, PostgreSQL)\n\n   Microsoft: .NET, SharePoint, SQL Server, etc.\n\nORACLE, "
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "hosting": [
+      {
+        "id": "1doui7esc",
+        "type": "title",
+        "title": {
+          "fr": "My CV",
+          "ar": "",
+          "en": ""
+        },
+        "subtitle": {
+          "fr": "My CV",
+          "ar": "",
+          "en": ""
+        },
+        "content": {
+          "fr": "Le CNI est doté d’un Data Center réservé pour l’hébergement  des grandes Applications de l’Etat, qui dispose d’une infrastructure  composée d’un ensemble d’équipements matériels, logiciels, réseau et de sécurité offrant un service d’hébergement sécurisant les données et les applications et garantissant  la disponibilité et l’accès aux différentes Applications.\n\nLe Data Center est équipé d’une cinquantaine de serveurs performants auxquelles sont connectés environ 4500 postes de travail implantés dans tous les départements ministériels, les directions régionales, les organismes publics et les communes.\n\nLes services d’hébergement du CNI  s’appuient sur un ensemble de plateformes  technologiques qui intègrent des équipements multi constructeurs et des environnements softwares commerciaux et libres répondant ainsi à la diversité des besoins technologiques et les spécificités des environnements d’exploitation.\n\nLe CNI a adopté un politique de sauvegarde et de préservation des données qui tient compte des spécificités des Applications métiers  hébergées. Cette politique  est déployée sur la base d’une solution de sauvegarde redondante.\n\n Pour  renforcer la sécurité des données et assurer la continuité d'activité des systèmes d'informations hébergés, le CNI dispose, aussi, d'un centre de backup conçu conformément aux normes et standards en vigueur, et offrant une solution de réplication asynchrone de données avec le Data Center du CNI.\n\nLe CNI, cherche toujours à satisfaire les utilisateurs du Data Center , en améliorant et assurant  :\n\n        dot yellow La qualité de service exigée par l’utilisateur (Administration, Citoyen, …) en termes d'accessibilité, de performance, de fiabilité, de disponibilité, de confidentialité, et d’évolutivité,\n\n        dot yellow Une bonne gestion des niveaux de services avec engagement sur les résultats,\n\n        dot yellow La mise en œuvre de  plans de continuité d’activités complets et opérationnels.\n\n En résume, le centre d'hébergement du CNI est doté de :\n\n        dot yellow Une bonne organisation du Data Center en termes de cohérence architecturale, d’outils efficaces d’administration,\n\n        dot yellow Solutions  de  sécurité physique maitrisées (accès, énergie, climatisation),\n\n        dot yellow Des contrats de maintenance avec tous les fournisseurs,\n\n        dot yellow Des solutions de sécurité logique maintenue à jour,\n\n        dot yellow Des solutions de sauvegarde sûres\n\n        dot yellow De plateformes matérielles redondantes,\n\n        dot yellow Une infrastructure de communication adéquate en termes de bande passante et de sécurité.",
+          "ar": "",
+          "en": ""
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "interoperability": [
+      {
+        "id": "l9913bzch",
+        "type": "title",
+        "title": {
+          "fr": "Réseaux et sécurité ",
+          "ar": "",
+          "en": ""
+        },
+        "subtitle": {
+          "fr": "Réseaux et sécurité ",
+          "ar": "",
+          "en": ""
+        },
+        "content": {
+          "fr": "Il s’agit principalement des services suivants :\n\n- Administration et Supervision des réseaux  et des solutions de sécurité ;\n\n- Etudes réseaux et sécurité :\n\n    dot yellow  Conception et design\n\n    dot yellow   Audit\n\n    dot yellow  Evaluation et optimisation\n\n    dot yellow Cahiers des charges et réception technique ;\n\n- Conseil, assistance et accompagnement pour la mise en place de réseaux et des solutions de sécurité ;\n\n- Mise en place et administration de plateformes SMS. ",
+          "ar": "",
+          "en": ""
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "deployment": [
+      {
+        "id": "7u37bpadg",
+        "type": "title",
+        "title": {
+          "fr": " Déploiement et Assistance ",
+          "ar": "",
+          "en": ""
+        },
+        "subtitle": {
+          "fr": "My CV",
+          "ar": "",
+          "en": ""
+        },
+        "content": {
+          "fr": "Pour assurer le déploiement et l'exploitation des applications développées pour l'administration, le Centre National de l'Informatique (CNI) a structuré son intervention autour de trois ateliers spécialisés : le premier consacré aux applications nationales (INSAF, ADEB, RACHED, SIGER, AMEN), le second dédié aux applications communes à l'administration (SDICA) telles que MANKOULET, MAKHZOUN, SYGEC, GESPARC et le suivi des entreprises sous-tutelle, et le troisième axé sur les applications déployées au niveau des gouvernorats, municipalités et délégations (MADANIA, GRB, Taxe locative, IGEBI, suivi des marchés et des projets). En parallèle, le CNI a mis en place un centre de services pour assurer une assistance transversale couvrant l'hébergement et l'exploitation des applications, la gestion des réseaux, la formation, l'accompagnement à l'utilisation des outils informatiques, le support aux activités commerciales et l'accompagnement dans la réalisation de projets. Ce dispositif s'appuie sur un manuel des procédures élaboré conformément aux normes ISO 9001:2008, pour garantir l'alignement avec le système qualité du CNI, et aux bonnes pratiques ITIL V3, référence reconnue pour la fourniture de services en technologies de l'information, assurant ainsi une prestation standardisée, efficace et orientée vers la satisfaction des utilisateurs.",
+          "ar": "",
+          "en": ""
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "training": [
+      {
+        "id": "vf9yyc3nq",
+        "type": "title",
+        "title": {
+          "fr": " Formation & certification ",
+          "ar": "",
+          "en": ""
+        },
+        "subtitle": {
+          "fr": "Documents",
+          "ar": "",
+          "en": ""
+        },
+        "content": {
+          "fr": "Formation au CNI:\n\nLe CNI propose chaque année un programme de séminaires de haut niveau et consacre les  moyens nécessaires pour assurer la qualité de la formation dans le domaine par :\n\n         dot yellow Des programmes précis et détaillés\n\n         dot yellow Un contenu et une démarche pédagogique rodés\n\n         dot yellow Une documentation de qualité\n\n         dot yellow Un environnement matériel performant\n\n         dot yellow les meilleurs formateurs spécialistes tunisiens & internationaux\n\n         dot yellow Une formation sur mesure à la demande.\n\nRessources  mobilisées\n\nNous signalons que le CNI dispose d’un centre de formation et de documentation doté de vingt experts formateurs certifiés ( PMP, réseaux, sécurité, java, Linux, BD…) et  regroupant  sept salles de formation et un amphithéâtre (capacité 200 places) tous équipés d’une connexion Internet et de matériels  informatiques et pédagogiques performants ainsi que d’une bibliothèque riche de 1286  titres sur des  thèmes innovants et d’ actualité TIC.\n\nFormation sur les applications nationales hébergées au CNI\n\nLe CNI assure des cycles de formation pour les utilisateurs des produits CNI et des applications nationales  tels que : le Système de Gestion du personnel de l’Etat ( INSAF), Suivi des missions à l’étranger, les applications du Schéma Directeur Informatique Commun de l’Administration \"SDICA\"…\n\nFormation sur mesure/à la demande\n\nEn outre, Le CNI organise des sessions de formation dédiées ou à la demande pour renforcer les compétences du personnel de  l’administration dans  différents thèmes : Référentiel et Management de l’informatique, KM, Architecture & Réseaux & Sécurité, outils de développements,e-gov….\n\nCette formation peut se dérouler en intra ou inter-organisme.\n\nSéminaires d’expertise :\n\nDans son programme de formation, le CNI organise des séminaires sur des thèmes innovants ou sur des tendances émergentes tels que Cloud Computing et au Big Data,et autour des problématiques stratégiques majeures pour les DSI : e-GOV, Interopérabilité, plan de continuité, Virtualisation des réseaux… \n\nCette formation est assurée par des formateurs experts professionnels internationaux de talent afin de faire partager leur expérience et pour présenter clairement des technologies innovantes.\n\nEvaluation des formations\n\nUne équipe qualité étudie en permanence les évaluations des séminaires selon les directives de la norme iso 9001. En liaison avec les animateurs experts de haut niveau, elle propose et met en œuvre les mesures destinées à améliorer la qualité des séminaires et le niveau de satisfaction des participants.\n\nFormation qualifiante :\n\nLe CNI organise des sessions de formation continue permettant aux fonctionnaires de l'administration d’évoluer dans leurs carrières, d’améliorer les compétences acquises, des nouvelles responsabilités, d'améliorer leurs situations administratives au sein de leurs organismes.\n\nLe CNI, une pépinière pour stagiaires:\n\nLe CNI reçoit et encadre régulièrement et d’une manière continue des étudiants des différentes institutions universitaires et professionnelles tunisiennes de formation en informatique ( projet de fin d’étude, stage d’initiation ou de perfectionnement), afin de compléter leurs connaissances académiques acquises et développer leurs capacités dans le domaine de l’informatique pour une meilleure insertion à la vie professionnelle.\n\nLe CNI reçoit en moyenne 200 stagiaires par an\n\nLa bibliothèque est ouverte aux étudiants, fonctionnaires.\n\nAbonnement : Pièces à fournir \n\n dot yellow Fonctionnaires:\n\n   - Une photocopie de la carte d'identité nationale\n\n   - Une attestation de travail\n\n   - Une enveloppe timbrée portant l'adresse exacte du fonctionnaire\n\n   - Une photo d'identité\n\n   - Un engagement signé à retirer de la bibliothèque\n\n dot yellow Etudiants:\n\n   - Une photocopie de la carte d'identité nationale\n\n   - Une enveloppe timbrée portant l'adresse exacte de l'étudiant\n\n   - Une photo d'identité\n\n   - Un engagement signé à retirer de la bibliothèque",
+          "ar": "",
+          "en": ""
+        },
+        "imageUrl": "",
+        "videoUrl": "",
+        "items": []
+      }
+    ],
+    "dynamic-6g5anc522": []
+  },
+  "partners": [
+    {
+      "id": "ati",
+      "name": {
+        "fr": "Agence Tunisienne d'Internet",
+        "ar": "الوكالة التونسية للإنترنت",
+        "en": "Tunisian Internet Agency"
+      },
+      "logo": "/assets/images/partenaire/ati.png",
+      "url": "https://www.ati.tn/",
+      "address": {
+        "fr": "13 rue de Jeddah 1002, Tunis",
+        "ar": "13 نهج جدة 1002، تونس",
+        "en": "13 Jeddah Street 1002, Tunis"
+      },
+      "phone": "(+216) 71 846 100",
+      "email": "info@ati.tn",
+      "fax": "",
+      "visible": true
+    },
+    {
+      "id": "cert",
+      "name": {
+        "fr": "Centre d'Études et de Recherche des Télécommunications",
+        "ar": "مركز الدراسات والبحوث للاتصالات",
+        "en": "CERT"
+      },
+      "logo": "/assets/images/partenaire/cert.png",
+      "url": "https://www.cert.tn/fr",
+      "address": {
+        "fr": "42 Rue Asdrubal, Tunis",
+        "ar": "42 نهج أسدربال، تونس",
+        "en": "42 Asdrubal Street, Tunis"
+      },
+      "phone": "(+216) 71 835 000",
+      "email": "contact@cert.mincom.tn",
+      "fax": "",
+      "visible": true
+    },
+    {
+      "id": "tuntrust",
+      "name": {
+        "fr": "Agence Nationale de Certification Électronique",
+        "ar": "الوكالة الوطنية للمصادقة الإلكترونية",
+        "en": "TunTrust"
+      },
+      "logo": "/assets/images/partenaire/tuntrust.png",
+      "url": "https://www.tuntrust.tn/",
+      "address": {
+        "fr": "Parc Technologique des Communications, Ariana",
+        "ar": "القطب التكنولوجي للاتصالات، أريانة",
+        "en": "Communications Technology Park, Ariana"
+      },
+      "phone": "(+216) 71 857 000",
+      "email": "contact@tuntrust.tn",
+      "fax": "",
+      "visible": true
+    },
+    {
+      "id": "innorpi",
+      "name": {
+        "fr": "INNORPI",
+        "ar": "المعهد الوطني للمواصفات والملكية الصناعية",
+        "en": "INNORPI"
+      },
+      "logo": "/assets/images/partenaire/innorpi.png",
+      "url": "https://www.innorpi.tn/",
+      "address": {
+        "fr": "Cité El Khadra, Tunis",
+        "ar": "حي الخضراء، تونس",
+        "en": "Cité El Khadra, Tunis"
+      },
+      "phone": "(+216) 71 806 758",
+      "email": "innorpi@innorpi.tn",
+      "fax": "",
+      "visible": true
+    },
+    {
+      "id": "ancs",
+      "name": {
+        "fr": "Agence Nationale de la Cybersécurité",
+        "ar": "الوكالة الوطنية للأمن السيبراني",
+        "en": "National Cybersecurity Agency"
+      },
+      "logo": "/assets/images/partenaire/ansi.png",
+      "url": "https://www.ancs.tn/fr",
+      "address": {
+        "fr": "94, Avenue Jugurtha Mutuelleville",
+        "ar": "94، شارع يوغرطة ميتيال فيل",
+        "en": "94, Jugurtha Avenue Mutuelleville"
+      },
+      "phone": "(+216) 71 843 200",
+      "email": "contact@ancs.tn",
+      "fax": "",
+      "visible": true
+    },
+    {
+      "id": "telecom",
+      "name": {
+        "fr": "Tunisie Télécom",
+        "ar": "اتصالات تونس",
+        "en": "Tunisia Telecom"
+      },
+      "logo": "/assets/images/partenaire/tunisietelecom.png",
+      "url": "https://www.tunisietelecom.tn/",
+      "address": {
+        "fr": "Jardin du Lac 2, Tunis",
+        "ar": "حدائق البحيرة 2، تونس",
+        "en": "Jardin du Lac 2, Tunis"
+      },
+      "phone": "(+216) 71 001 000",
+      "email": "contact@tunisietelecom.tn",
+      "fax": "",
+      "visible": true
+    },
+    {
+      "id": "mtc",
+      "name": {
+        "fr": "Ministère des Technologies de la Communication",
+        "ar": "وزارة تكنولوجيات الاتصال",
+        "en": "Ministry of Communication Technologies"
+      },
+      "logo": "/assets/images/partenaire/mtc.png",
+      "url": "https://www.mtc.gov.tn/",
+      "address": {
+        "fr": "Avenue Habib Bourguiba, Tunis 1001",
+        "ar": "شارع الحبيب بورقيبة، تونس 1001",
+        "en": "Habib Bourguiba Avenue, Tunis 1001"
+      },
+      "phone": "(+216) 71 359 000",
+      "email": "contact@mtc.gov.tn",
+      "fax": "",
+      "visible": true
+    },
+    {
+      "id": "cmnwp9g5p",
+      "name": {
+        "fr": "La Poste Tunisienne",
+        "ar": "",
+        "en": ""
+      },
+      "logo": "/assets/images/partenaire/laposte.png",
+      "url": "https://www.poste.tn/",
+      "address": {
+        "fr": " Rue Hedi Nouira, 1023 Tunis.",
+        "ar": "",
+        "en": ""
+      },
+      "phone": "71 839 000",
+      "fax": " 71 831 174",
+      "email": "ONP@poste.tn",
+      "visible": true
+    },
+    {
+      "name": {
+        "fr": "union européenne ",
+        "ar": "",
+        "en": ""
+      },
+      "address": {
+        "fr": "Rue du Lac Biwa, B.P. 150 - 1053 Les Berges du Lac - Tunis",
+        "ar": "",
+        "en": ""
+      },
+      "logo": "/assets/images/news/1777420603799.png",
+      "url": "https://europa.eu",
+      "phone": "+ 216 71 960 330",
+      "email": "",
+      "id": "p-1777420736503",
+      "visible": true
+    },
+    {
+      "id": "1777594390804",
+      "name": {
+        "fr": "as<jzukjhgfg",
+        "ar": "",
+        "en": ""
+      },
+      "logo": "/assets/images/news/1777594402614.jpg",
+      "url": "",
+      "address": {
+        "fr": "27rue sidi Ali azouz tebourba Manouba",
+        "ar": "",
+        "en": ""
+      },
+      "phone": "96346147",
+      "email": "hajkoubairaziz@gmail.com",
+      "visible": true
+    }
+  ],
+  "pdfDocuments": [
+    {
+      "id": "1777551125545",
+      "title": {
+        "fr": "publication des résultats_17_2025",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551162411.pdf",
+      "category": "Appel d'offres"
+    },
+    {
+      "id": "1777551171292",
+      "title": {
+        "fr": "publication du résultat de la consultation AO_08_2025choix d'un avocat",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551182334.pdf",
+      "category": "Appel d'offres"
+    },
+    {
+      "id": "1777551190590",
+      "title": {
+        "fr": "Publication_des résultats_C_16_2025",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551195177.pdf",
+      "category": "Appel d'offres"
+    },
+    {
+      "id": "1777551213933",
+      "title": {
+        "fr": "publication_des réultats_C_15_2025",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551224391.pdf",
+      "category": "Appel d'offres"
+    },
+    {
+      "id": "1777551376794",
+      "title": {
+        "fr": "publication_des_résultats_mobilab",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551383953.pdf",
+      "category": "Appel d'offres"
+    },
+    {
+      "id": "1777551435685",
+      "title": {
+        "fr": "publication_des_résultats_PIFS",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551444405.pdf",
+      "category": "Appel d'offres"
+    },
+    {
+      "id": "1777551484040",
+      "title": {
+        "fr": "Résultat de l'appel d'offres AO 202025",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551493475.pdf",
+      "category": "Appel d'offres"
+    },
+    {
+      "id": "1777551522775",
+      "title": {
+        "fr": "Résultats de la consultation",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551532515.pdf",
+      "category": "Appel d'offres"
+    },
+    {
+      "id": "1777551683204",
+      "title": {
+        "fr": "CBB.FR-+final",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551715300.pdf",
+      "category": "Document"
+    },
+    {
+      "id": "1777551745720",
+      "title": {
+        "fr": "CNI_Programme_Formation_G_CNI_UFR_CF_SR_VF_PUB_2026",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551754243.pdf",
+      "category": "Document"
+    },
+    {
+      "id": "1777551779049",
+      "title": {
+        "fr": "dpliant_suivi_des_projet ",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551787512.pdf",
+      "category": "Document"
+    },
+    {
+      "id": "1777551815099",
+      "title": {
+        "fr": "GRB.FR ",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551821859.pdf",
+      "category": "Document"
+    },
+    {
+      "id": "1777551849553",
+      "title": {
+        "fr": "insaf.fr (1)",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551857342.pdf",
+      "category": "Document"
+    },
+    {
+      "id": "1777551951861",
+      "title": {
+        "fr": "Madania.fr",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777551961245.pdf",
+      "category": "Document"
+    },
+    {
+      "id": "1777551986339",
+      "title": {
+        "fr": "RACHED2.FR ",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777552004766.pdf",
+      "category": "Document"
+    },
+    {
+      "id": "1777552021841",
+      "title": {
+        "fr": "RNIA-FR ",
+        "ar": "",
+        "en": ""
+      },
+      "url": "/documents/1777552028032.pdf",
+      "category": "Document"
+    }
+  ],
+  "presentation": {
+    "title": {
+      "fr": "Pionnier de la Transformation Digitale",
+      "ar": "رائد التحول الرقمي",
+      "en": "Digital Transformation Pioneer"
+    },
+    "content": {
+      "fr": "🏛️ Qu'est-ce que le CNI ?\n→ Un établissement public autonome, spécialisé dans l'informatique et les TIC.\n\n🔗 Rattachement\n→ Placé sous la tutelle du Ministère des Technologies de la Communication.\n\n✅ Certification\n→ ISO 9001 version 2015 (qualité des services).\n\n🎯 Son rôle\n→ Accompagner l'administration tunisienne dans ses projets numériques :\n   conseil, développement, hébergement, formation et support.",
+      "ar": "المركز الوطني للإعلامية (CNI) هو المؤسسة المحورية للدولة التونسية لتنفيذ استراتيجياتها الرقمية. منذ أكثر من 50 عامًا، نعمل من أجل إدارة حديثة وفعالة وفي خدمة المواطن.",
+      "en": "The National IT Center (CNI) is the pivotal institution of the Tunisian State for the implementation of its digital strategies. For over 50 years, we have been working for a modern, efficient administration at the service of the citizen."
+    }
+  },
+  "projects": [
+    {
+      "id": "tracking",
+      "title": {
+        "fr": "Suivi des projets",
+        "ar": "متابعة المشاريع",
+        "en": "Project Tracking"
+      },
+      "image": "/assets/images/projet/suivi-projets.png",
+      "pdf": "/documents/1777422376077.pdf",
+      "color": "#5f8e67"
+    },
+    {
+      "id": "tuneps",
+      "title": {
+        "fr": "TUNEPS",
+        "ar": "TUNEPS",
+        "en": "TUNEPS"
+      },
+      "image": "/assets/images/projet/tuneps.png",
+      "pdf": "/documents/1777422385461.pdf",
+      "color": "#e69a2d"
+    },
+    {
+      "id": "intranet",
+      "title": {
+        "fr": "Intranet pour l'administration",
+        "ar": "الإنترانت للإدارة",
+        "en": "Intranet for Administration"
+      },
+      "image": "/assets/images/projet/intranet.png",
+      "pdf": "/documents/1777422395223.pdf",
+      "color": "#1a6b8a"
+    },
+    {
+      "id": "interop",
+      "title": {
+        "fr": "Solutions Interopérabilité",
+        "ar": "التبادل البيني",
+        "en": "Interoperability Solutions"
+      },
+      "image": "/assets/images/projet/interop.png",
+      "pdf": "/documents/document/RNIA-FR (1).pdf",
+      "color": "#fbc000"
+    }
+  ],
+  "services": [
+    {
+      "id": "consulting",
+      "view": "consulting",
+      "title": {
+        "fr": "Assistance",
+        "ar": "الاستشارة والمساندة",
+        "en": "Consulting & Support"
+      },
+      "description": {
+        "fr": "Accompagnement des organismes publics dans leur transformation digitale.",
+        "ar": "مرافقة الهياكل العمومية في تحولها الرقمي.",
+        "en": "Guiding public organizations in their digital transformation."
+      },
+      "icon": "Briefcase",
+      "sections": [
+        {
+          "id": "g7frxakpm",
+          "type": "text",
+          "title": {
+            "fr": "Ingénierie des Systèmes d'Information",
+            "ar": "هندسة نظم المعلومات",
+            "en": "New point"
+          },
+          "content": {
+            "fr": "Analyse des risques et plan de mitigation\n\nÉtude d'opportunité et étude préalable\n\nÉtude organisationnelle approfondie\n\nÉlaboration des Schémas Directeurs Informatiques (SDI)\n\nAssistance au dépouillement des offres",
+            "ar": "تحليل المخاطر وخطة التخفيف\n\nدراسة الجدوى والدراسة التمهيدية\n\nدراسة تنظيمية متعمقة\n\nوضع الخطط التوجيهية لتكنولوجيا المعلومات (SDI)\n\nالمساعدة في تقييم العروض",
+            "en": ""
+          }
+        },
+        {
+          "id": "saxlm6sta",
+          "type": "text",
+          "title": {
+            "fr": "Réseaux & Sécurité",
+            "ar": "الشبكات والأمن",
+            "en": "New point"
+          },
+          "content": {
+            "fr": "Conformité aux normes ISO 27001\n\nÉtude de réseaux et architectures sécurisées\n\nAssistance à la réception et installation\n\nÉlaboration des cahiers des charges réseaux\n\nConseil et avis techniques avancés",
+            "ar": "الامتثال لمعايير ISO 27001\n\nدراسة الشبكات والبنى التحتية الآمنة\n\nالمساعدة في استلام المعدات وتركيبها\n\nإعداد مواصفات الشبكات\n\nالاستشارات والمشورة الفنية المتقدمة",
+            "en": ""
+          }
+        }
+      ],
+      "items": {
+        "fr": [],
+        "ar": [],
+        "en": []
+      },
+      "imageUrl": "",
+      "fullContent": {
+        "fr": "🔹 Le volet Déploiement, structuré autour de trois ateliers :\nApplications nationales : INSAF, ADEB, RACHED, SIGER, AMEN\nApplications communes à l'administration (SDICA) : MANKOULET, MAKHZOUN, SYGEC, suivi des entreprises sous-tutelle, GESPARC\nApplications locales (gouvernorats, municipalités, délégations) : MADANIA, GRB, Taxe locative, IGEBI, suivi des marchés et projets\n🔹 Le volet Assistance, via un centre de services couvrant :\nHébergement et exploitation des applications\nGestion des réseaux\nFormation et accompagnement\nSupport à l'utilisation des applications\nActivités commerciales et réalisation de projets\n🔹 Le cadre de référence du manuel des procédures :\nNorme ISO 9001:2008 pour la qualité\nRéférentiel ITIL V3 pour la gestion des services IT",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "development",
+      "view": "development",
+      "title": {
+        "fr": "Développement",
+        "ar": "الهندسة البرمجية",
+        "en": "Software Engineering"
+      },
+      "description": {
+        "fr": "Développement des Grandes Applications EGOV",
+        "ar": "تطوير مخصص باستخدام أحدث التقنيات.",
+        "en": "Custom development using modern frameworks."
+      },
+      "icon": "Code",
+      "sections": [
+        {
+          "id": "g0n9fnkh1",
+          "type": "text",
+          "title": {
+            "fr": "Nouveau point",
+            "ar": "نقطة جديدة",
+            "en": "New point"
+          },
+          "content": {
+            "fr": "Le CNI assure le développement  de projets avec des e services ou m services   par ses propres moyens ou en partenariat sur des environnements multiples open source ou propriétaires.\n\nIl dispose de  compétences  certifiées OS,  SGBD et outils de développement , CMS :\n\n   open source (Java , PHP, Drupal, Liferay, My SQL , PostGres SQL)\n\n    Microsoft : Dot Net, Sharepoint   SQL Server ,..\n\n  ORACLE, ",
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "items": {
+        "fr": [],
+        "ar": [],
+        "en": []
+      },
+      "imageUrl": "",
+      "fullContent": {
+        "fr": "Le CNI assure le développement  de projets avec des e services ou m services   par ses propres moyens ou en partenariat sur des environnements multiples open source ou propriétaires.\n\nIl dispose de  compétences  certifiées OS,  SGBD et outils de développement , CMS :\n\n    open source (Java , PHP, Drupal, Liferay, My SQL , PostGres SQL)\n\n     Microsoft : Dot Net, Sharepoint   SQL Server ,..\n\n    ORACLE, ",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "project-management",
+      "view": "project-management",
+      "title": {
+        "fr": "Hébergement",
+        "ar": "متابعة المشاريع",
+        "en": "Project Management"
+      },
+      "description": {
+        "fr": " Acceuil / PRESTATIONS / Hébergement",
+        "ar": "قيادة فنية وتقنية من البداية إلى النهاية.",
+        "en": "End-to-end technical and functional management."
+      },
+      "icon": "Settings",
+      "sections": [
+        {
+          "id": "ia6j3nxkr",
+          "type": "text",
+          "title": {
+            "fr": "Hébergement",
+            "ar": "نقطة جديدة",
+            "en": "New point"
+          },
+          "content": {
+            "fr": "Le CNI est doté d’un Data Center réservé pour l’hébergement  des grandes Applications de l’Etat, qui dispose d’une infrastructure  composée d’un ensemble d’équipements matériels, logiciels, réseau et de sécurité offrant un service d’hébergement sécurisant les données et les applications et garantissant  la disponibilité et l’accès aux différentes Applications.\n\nLe Data Center est équipé d’une cinquantaine de serveurs performants auxquelles sont connectés environ 4500 postes de travail implantés dans tous les départements ministériels, les directions régionales, les organismes publics et les communes.\n\nLes services d’hébergement du CNI  s’appuient sur un ensemble de plateformes  technologiques qui intègrent des équipements multi constructeurs et des environnements softwares commerciaux et libres répondant ainsi à la diversité des besoins technologiques et les spécificités des environnements d’exploitation.\n\nLe CNI a adopté un politique de sauvegarde et de préservation des données qui tient compte des spécificités des Applications métiers  hébergées. Cette politique  est déployée sur la base d’une solution de sauvegarde redondante.\n\n Pour  renforcer la sécurité des données et assurer la continuité d'activité des systèmes d'informations hébergés, le CNI dispose, aussi, d'un centre de backup conçu conformément aux normes et standards en vigueur, et offrant une solution de réplication asynchrone de données avec le Data Center du CNI.\n\nLe CNI, cherche toujours à satisfaire les utilisateurs du Data Center , en améliorant et assurant  :\n\n         La qualité de service exigée par l’utilisateur (Administration, Citoyen, …) en termes d'accessibilité, de performance, de fiabilité, de disponibilité, de confidentialité, et d’évolutivité,\n\n        dot yellow Une bonne gestion des niveaux de services avec engagement sur les résultats,\n\n        dot yellow La mise en œuvre de  plans de continuité d’activités complets et opérationnels.\n\n En résume, le centre d'hébergement du CNI est doté de :\n\n         Une bonne organisation du Data Center en termes de cohérence architecturale, d’outils efficaces d’administration,\n\n     Solutions  de  sécurité physique maitrisées (accès, énergie, climatisation),\n\n  Des contrats de maintenance avec tous les fournisseurs,\n\n         Des solutions de sécurité logique maintenue à jour,\n Des solutions de sauvegarde sûres\n\n         De plateformes matérielles redondantes,\n\n         Une infrastructure de communication adéquate en termes de bande passante et de sécurité.",
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "items": {
+        "fr": [],
+        "ar": [],
+        "en": []
+      },
+      "imageUrl": "",
+      "fullContent": {
+        "fr": "Le CNI est doté d’un Data Center réservé pour l’hébergement  des grandes Applications de l’Etat, qui dispose d’une infrastructure  composée d’un ensemble d’équipements matériels, logiciels, réseau et de sécurité offrant un service d’hébergement sécurisant les données et les applications et garantissant  la disponibilité et l’accès aux différentes Applications.\n\nLe Data Center est équipé d’une cinquantaine de serveurs performants auxquelles sont connectés environ 4500 postes de travail implantés dans tous les départements ministériels, les directions régionales, les organismes publics et les communes.\n\nLes services d’hébergement du CNI  s’appuient sur un ensemble de plateformes  technologiques qui intègrent des équipements multi constructeurs et des environnements softwares commerciaux et libres répondant ainsi à la diversité des besoins technologiques et les spécificités des environnements d’exploitation.\n\nLe CNI a adopté un politique de sauvegarde et de préservation des données qui tient compte des spécificités des Applications métiers  hébergées. Cette politique  est déployée sur la base d’une solution de sauvegarde redondante.\n\n Pour  renforcer la sécurité des données et assurer la continuité d'activité des systèmes d'informations hébergés, le CNI dispose, aussi, d'un centre de backup conçu conformément aux normes et standards en vigueur, et offrant une solution de réplication asynchrone de données avec le Data Center du CNI.\n\nLe CNI, cherche toujours à satisfaire les utilisateurs du Data Center , en améliorant et assurant  :\n\n        La qualité de service exigée par l’utilisateur (Administration, Citoyen, …) en termes d'accessibilité, de performance, de fiabilité, de disponibilité, de confidentialité, et d’évolutivité,\n\n         Une bonne gestion des niveaux de services avec engagement sur les résultats,\n\n         La mise en œuvre de  plans de continuité d’activités complets et opérationnels.\n\n En résume, le centre d'hébergement du CNI est doté de :\n\n         Une bonne organisation du Data Center en termes de cohérence architecturale, d’outils efficaces d’administration,\n\n         Solutions  de  sécurité physique maitrisées (accès, énergie, climatisation),\n\n        Des contrats de maintenance avec tous les fournisseurs,\n\n         Des solutions de sécurité logique maintenue à jour,\n\n         Des solutions de sauvegarde sûres\n\n        De plateformes matérielles redondantes,\n\n        Une infrastructure de communication adéquate en termes de bande passante et de sécurité.",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "business-continuity",
+      "view": "business-continuity",
+      "title": {
+        "fr": "Continuité d'Activité",
+        "ar": "استمرارية النشاط",
+        "en": "Business Continuity"
+      },
+      "description": {
+        "fr": "Solutions de Backup et de reprise d'activité après sinistre (PRA).",
+        "ar": "حلول النسخ الاحتياطي واسترداد الكوارث.",
+        "en": "Backup and Disaster Recovery Solutions."
+      },
+      "icon": "Activity",
+      "sections": [
+        {
+          "id": "1lu4osze7",
+          "type": "text",
+          "title": {
+            "fr": "Nouveau point",
+            "ar": "نقطة جديدة",
+            "en": "New point"
+          },
+          "content": {
+            "fr": "Créé en 2006 à l'initiative du Ministère des Technologies de la Communication et soutenu par la Banque Mondiale, le Centre National de Backup a pour mission de sauvegarder et sécuriser les applications critiques de l'État. Doté d'un datacenter aux normes internationales, d'une connectivité fibre optique haut débit et d'une équipe technique experte sous surveillance 24h/24, il propose quatre types de services : le secours mutualisé (ressources partagées), le secours dédié (plateforme personnalisée), la location d'espaces techniques aménagés (salle blanche, locaux de repli) et l'accompagnement en conseil et audit pour la continuité d'activité. En cas de sinistre, il garantit ainsi la résilience et la pérennité des services publics essentiels.",
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "items": {
+        "fr": [],
+        "ar": [],
+        "en": []
+      },
+      "imageUrl": "",
+      "fullContent": {
+        "fr": "Initié en 2006 par le Ministère des Technologies de l'Information et de la Communication avec le soutien de la Banque Mondiale, le Centre National de Backup a pour mission principale d'assurer la sauvegarde et la sécurité des applications informatiques critiques de l'État. Agissant aujourd'hui comme site de secours stratégique, il dispose d'infrastructures de pointe comprenant un datacenter aux normes, une connectivité fibre optique haut débit redondante (backbone IP/MPLS et ouverture internationale), ainsi qu'une équipe technique experte et une sécurité physique assurée 24h/24. Le Centre propose une offre de services complète articulée autour de quatre axes : le secours mutualisé pour l'optimisation des ressources, le secours dédié pour des plateformes exclusives, la location d'espaces techniques aménagés (salles blanches, locaux de repli), et des services connexes de conseil et d'audit en matière de sauvegarde et de continuité d'activités, répondant ainsi aux besoins des institutions publiques et privées en matière de résilience numérique.",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "training",
+      "view": "training",
+      "title": {
+        "fr": "Formation & Certification",
+        "ar": "التكوين والإشهاد",
+        "en": "Training & Certification"
+      },
+      "description": {
+        "fr": "Documents",
+        "ar": "نقل المهارات والشهادات الدولية.",
+        "en": "Skills transfer and international certifications."
+      },
+      "icon": "GraduationCap",
+      "sections": [
+        {
+          "id": "i4celeaz2",
+          "type": "text",
+          "title": {
+            "fr": "Formation au CNI:",
+            "ar": "نقطة جديدة",
+            "en": "New point"
+          },
+          "content": {
+            "fr": "Le CNI propose chaque année un programme de formation complet et de haute qualité, appuyé par un centre dédié doté de 20 experts formateurs certifiés (PMP, réseaux, sécurité, Java, Linux, bases de données…), de 7 salles équipées, d'un amphithéâtre de 200 places et d'une bibliothèque spécialisée de 1 286 ouvrages TIC. Il assure des cycles de formation sur les applications nationales qu'il héberge (INSAF, suivi des missions, SDICA…), des sessions sur mesure à la demande (en intra ou inter-organismes) sur des thèmes variés (management SI, architecture, e-gov, cybersécurité…), ainsi que des séminaires d'expertise animés par des professionnels internationaux sur des sujets innovants comme le Cloud, le Big Data ou la continuité d'activité. Conformément à la norme ISO 9001, chaque formation fait l'objet d'une évaluation continue pour garantir la satisfaction des participants. Le CNI propose également des formations qualifiantes pour l'évolution professionnelle des agents publics et accueille chaque année environ 200 stagiaires (étudiants et jeunes diplômés) pour des projets de fin d'études ou stages d'initiation. Enfin, sa bibliothèque est ouverte aux fonctionnaires et étudiants, sur présentation des pièces requises (carte d'identité, attestation de travail pour les fonctionnaires, photo, enveloppe timbrée et engagement signé).",
+            "ar": "",
+            "en": ""
+          }
+        }
+      ],
+      "items": {
+        "fr": [],
+        "ar": [],
+        "en": []
+      },
+      "imageUrl": "",
+      "fullContent": {
+        "fr": "Formation au CNI:\n\nLe CNI propose chaque année un programme de séminaires de haut niveau et consacre les  moyens nécessaires pour assurer la qualité de la formation dans le domaine par :\n\n          Des programmes précis et détaillés\n\n         Un contenu et une démarche pédagogique rodés\n\n          Une documentation de qualité\n\n          Un environnement matériel performant\n\n         les meilleurs formateurs spécialistes tunisiens & internationaux\n\n          Une formation sur mesure à la demande.\n\nRessources  mobilisées\n\nNous signalons que le CNI dispose d’un centre de formation et de documentation doté de vingt experts formateurs certifiés ( PMP, réseaux, sécurité, java, Linux, BD…) et  regroupant  sept salles de formation et un amphithéâtre (capacité 200 places) tous équipés d’une connexion Internet et de matériels  informatiques et pédagogiques performants ainsi que d’une bibliothèque riche de 1286  titres sur des  thèmes innovants et d’ actualité TIC.\n\nFormation sur les applications nationales hébergées au CNI\n\nLe CNI assure des cycles de formation pour les utilisateurs des produits CNI et des applications nationales  tels que : le Système de Gestion du personnel de l’Etat ( INSAF), Suivi des missions à l’étranger, les applications du Schéma Directeur Informatique Commun de l’Administration \"SDICA\"…\n\nFormation sur mesure/à la demande\n\nEn outre, Le CNI organise des sessions de formation dédiées ou à la demande pour renforcer les compétences du personnel de  l’administration dans  différents thèmes : Référentiel et Management de l’informatique, KM, Architecture & Réseaux & Sécurité, outils de développements,e-gov….\n\nCette formation peut se dérouler en intra ou inter-organisme.\n\nSéminaires d’expertise :\n\nDans son programme de formation, le CNI organise des séminaires sur des thèmes innovants ou sur des tendances émergentes tels que Cloud Computing et au Big Data,et autour des problématiques stratégiques majeures pour les DSI : e-GOV, Interopérabilité, plan de continuité, Virtualisation des réseaux… \n\nCette formation est assurée par des formateurs experts professionnels internationaux de talent afin de faire partager leur expérience et pour présenter clairement des technologies innovantes.\n\nEvaluation des formations\n\nUne équipe qualité étudie en permanence les évaluations des séminaires selon les directives de la norme iso 9001. En liaison avec les animateurs experts de haut niveau, elle propose et met en œuvre les mesures destinées à améliorer la qualité des séminaires et le niveau de satisfaction des participants.\n\nFormation qualifiante :\n\nLe CNI organise des sessions de formation continue permettant aux fonctionnaires de l'administration d’évoluer dans leurs carrières, d’améliorer les compétences acquises, des nouvelles responsabilités, d'améliorer leurs situations administratives au sein de leurs organismes.\n\nLe CNI, une pépinière pour stagiaires:\n\nLe CNI reçoit et encadre régulièrement et d’une manière continue des étudiants des différentes institutions universitaires et professionnelles tunisiennes de formation en informatique ( projet de fin d’étude, stage d’initiation ou de perfectionnement), afin de compléter leurs connaissances académiques acquises et développer leurs capacités dans le domaine de l’informatique pour une meilleure insertion à la vie professionnelle.\n\nLe CNI reçoit en moyenne 200 stagiaires par an\n\nLa bibliothèque est ouverte aux étudiants, fonctionnaires.\n\nAbonnement : Pièces à fournir \n\n  Fonctionnaires:\n\n   - Une photocopie de la carte d'identité nationale\n\n   - Une attestation de travail\n\n   - Une enveloppe timbrée portant l'adresse exacte du fonctionnaire\n\n   - Une photo d'identité\n\n   - Un engagement signé à retirer de la bibliothèque\n\n  Etudiants:\n\n   - Une photocopie de la carte d'identité nationale\n\n   - Une enveloppe timbrée portant l'adresse exacte de l'étudiant\n\n   - Une photo d'identité\n\n   - Un engagement signé à retirer de la bibliothèque",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "intranet",
+      "view": "intranet-services",
+      "title": {
+        "fr": "Administration  Réseau",
+        "ar": "خدمات الإنترانت والعمل التشاركي",
+        "en": "Intranet & Collaborative Services"
+      },
+      "description": {
+        "fr": "",
+        "ar": "البريد الإلكتروني، البوابات التشاركية، مساحة العمل.",
+        "en": "Email Services, Collaborative Portals, Workspace."
+      },
+      "icon": "",
+      "sections": [
+        {
+          "id": "w3qtpn2fy",
+          "type": "text",
+          "title": {
+            "fr": "Documents",
+            "ar": "نقطة جديدة",
+            "en": "New point"
+          },
+          "content": {
+            "fr": "Le CNI propose une offre complète en réseaux et sécurité, couvrant l'administration et la supervision des infrastructures, ainsi que des études spécialisées (conception, audit, évaluation, optimisation et rédaction de cahiers des charges). Il accompagne ses clients dans la mise en place de réseaux et de solutions de sécurité, du conseil à l'assistance technique, et assure également le déploiement et la gestion de plateformes SMS. Une expertise globale pour des infrastructures fiables, sécurisées et performantes.",
+            "ar": "",
+            "en": ""
+          }
+        }
+      ]
+    }
+  ],
+  "sideImages": [
+    {
+      "id": "pq3wljfqx",
+      "url": "/assets/images/news/1776794297642-backup_dup.png",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "jb3lqhl0x",
+      "url": "/assets/images/news/1776794308316-anniversary_50_real.png",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "q9sggyw1t",
+      "url": "/assets/images/news/1776794323954-isie_new.png",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "n72w9xy7j",
+      "url": "/assets/images/news/1776794341529-hero_hotline.jpg",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "gfvkuyns2",
+      "url": "/assets/images/news/1776794362234-recrutement.png",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    }
+  ],
+  "stats": [
+    {
+      "id": "s1",
+      "label": {
+        "fr": "Années d'Expérience",
+        "ar": "سنة خبرة",
+        "en": "Years of Experience"
+      },
+      "value": "50+",
+      "icon": "Award",
+      "color": "blue"
+    },
+    {
+      "id": "s2",
+      "label": {
+        "fr": "Projets Réalisés",
+        "ar": "مشروع منجز",
+        "en": "Completed Projects"
+      },
+      "value": "500+",
+      "icon": "Briefcase",
+      "color": "emerald"
+    }
+  ],
+  "tenders": [],
+  "testField": "HelloMongo",
+  "trainings": [
+    {
+      "id": "t1",
+      "title": {
+        "fr": "Formation Continue",
+        "ar": "التكوين المستمر",
+        "en": "Continuous Training"
+      },
+      "description": {
+        "fr": "Programmes adaptés aux besoins des administrations et des entreprises.",
+        "ar": "برامج تتناسب مع احتياجات الإدارات والمؤسسات.",
+        "en": "Programs adapted to the needs of administrations and businesses."
+      },
+      "duration": "Variable",
+      "price": "Sur Devis",
+      "category": "Professionnel"
+    },
+    {
+      "id": "t2",
+      "title": {
+        "fr": "Certifications Internationales",
+        "ar": "إشهادات دولية",
+        "en": "International Certifications"
+      },
+      "description": {
+        "fr": "Préparation et passage d'examens pour les standards mondiaux.",
+        "ar": "التحضير واجتياز الامتحانات للمعايير العالمية.",
+        "en": "Preparation and examination for global standards."
+      },
+      "duration": "Variable",
+      "price": "Sur Devis",
+      "category": "Certification"
+    },
+    {
+      "id": "t3",
+      "title": {
+        "fr": "E-learning",
+        "ar": "التعلم الإلكتروني",
+        "en": "E-learning"
+      },
+      "description": {
+        "fr": "Plateforme d'apprentissage à distance flexible et interactive.",
+        "ar": "منصة تعلم عن بعد مرنة وتفاعلية.",
+        "en": "Flexible and interactive distance learning platform."
+      },
+      "duration": "Variable",
+      "price": "Gratuit / Premium",
+      "category": "En Ligne"
+    }
+  ],
+  "visibility": {
+    "hero": true,
+    "presentation": true,
+    "features": true,
+    "services": true,
+    "stats": true,
+    "news": true,
+    "partners": true,
+    "projects": true,
+    "articles": true,
+    "cloud": true,
+    "building": true,
+    "cert": true,
+    "maintenance": true,
+    "chatbot": true,
+    "topbar": true,
+    "fiscal": true,
+    "rne": true
+  },
+  "contactPage": {
+    "heroTitle": {
+      "fr": "Contactez nos experts",
+      "ar": "اتصل بخبرائنا",
+      "en": "Contact our experts"
+    },
+    "heroSubtitle": {
+      "fr": "Contact",
+      "ar": "اتصل بنا",
+      "en": "Contact"
+    },
+    "description": {
+      "fr": "Nous sommes à votre disposition pour vous accompagner dans vos projets digitaux.",
+      "ar": "نحن على ذمتكم لمرافقتكم في مشاريعكم الرقمية.",
+      "en": "We are at your disposal to support you in your digital projects."
+    },
+    "phone": {
+      "label": {
+        "fr": "Standard",
+        "ar": "الموزع",
+        "en": "Switchboard"
+      },
+      "value": "+216 71 783 055",
+      "hours": {
+        "fr": "Lun-Ven, 08h - 17h",
+        "ar": "الإثنين-الجمعة، 08 صباحًا - 17 مساءً",
+        "en": "Mon-Fri, 08am - 05pm"
+      }
+    },
+    "email": {
+      "label": {
+        "fr": "Email",
+        "ar": "البريد الإلكتروني",
+        "en": "Email"
+      },
+      "value": "webcni@cni.tn",
+      "support": {
+        "fr": "Support 24/7",
+        "ar": "دعم 24/7",
+        "en": "Support 24/7"
+      }
+    },
+    "address": {
+      "label": {
+        "fr": "Siège Social",
+        "ar": "المقر الاجتماعي",
+        "en": "Headquarters"
+      },
+      "value": {
+        "fr": "17, rue Belhassen Ben Chaâbane, 1005 El Omrane, Tunis",
+        "ar": "17 نهج بلحسن بن شعبان، 1005 العمران، تونس",
+        "en": "17, Belhassen Ben Chaabane Street, 1005 El Omrane, Tunis"
+      }
+    },
+    "workingHours": {
+      "label": {
+        "fr": "Horaires",
+        "ar": "ساعات العمل",
+        "en": "Hours"
+      },
+      "value": {
+        "fr": "Lun - Ven: 08:00 - 17:00",
+        "ar": "الإثنين - الجمعة: 08:00 - 17:00",
+        "en": "Mon - Fri: 08:00 - 17:00"
+      }
+    },
+    "googleMapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3194.225!2d10.1658505!3d36.8126965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12fd3386aae7a5f9%3A0x48d6f4f6afb7d57!2sCentre%20National%20de%20l'Informatique%20(CNI)!5e0!3m2!1sfr!2stn!4v1714512565432!5m2!1sfr!2stn"
+  },
+  "footerImages": [
+    {
+      "id": "1777591151795",
+      "url": "/assets/images/news/1777591216332.jpg",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "1777591218432",
+      "url": "/assets/images/news/1777591230888.jpg",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "1777591233544",
+      "url": "/assets/images/news/1777591237097.jpg",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "1777591238574",
+      "url": "/assets/images/news/1777591245817.jpg",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "1777591247476",
+      "url": "/assets/images/news/1777591254454.jpg",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "1777591256445",
+      "url": "/assets/images/news/1777591261992.jpg",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "1777591263809",
+      "url": "/assets/images/news/1777591269393.jpg",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "1777591271367",
+      "url": "/assets/images/news/1777591277141.jpg",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "1777591278661",
+      "url": "/assets/images/news/1777591287083.jpg",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "1777591291413",
+      "url": "/assets/images/news/1777591297097.jpg",
+      "label": {
+        "fr": "",
+        "ar": "",
+        "en": ""
+      }
+    }
+  ],
+  "loginConfig": {
+    "title": {
+      "fr": "Connexion",
+      "ar": "تسجيل الدخول",
+      "en": "Login"
+    },
+    "subtitle": {
+      "fr": "Accédez à votre espace sécurisé",
+      "ar": "الولوج إلى فضاءكم المؤمن",
+      "en": "Access your secure space"
+    },
+    "welcomeTitle": {
+      "fr": "Bon retour parmi nous",
+      "ar": "مرحباً بعودتكم",
+      "en": "Welcome back"
+    },
+    "welcomeText": {
+      "fr": "Votre point d'accès unifié pour les services administratifs numériques.",
+      "ar": "بوابتكم الموحدة للولوج الآمن إلى الخدمات الإدارية الرقمية.",
+      "en": "Your unified access point for digital administrative services."
+    },
+    "brandName": "Centre National D'informatique",
+    "logo": "/assets/images/news/1777656482784.png",
+    "showRegister": false
+  }
+}
