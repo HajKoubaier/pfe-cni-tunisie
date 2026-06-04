@@ -366,8 +366,15 @@ app.put('/api/users/:id', protect, restrictTo('admin'), async (req, res) => {
 });
 
 app.delete('/api/users/:id', protect, restrictTo('admin'), async (req, res) => { 
-  await User.findByIdAndDelete(req.params.id); 
-  res.json({ success: true }); 
+  try {
+    const deleted = await User.findByIdAndDelete(req.params.id); 
+    if (!deleted) {
+      return res.status(404).json({ error: 'Utilisateur non trouvé' });
+    }
+    res.json({ success: true }); 
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
 });
 
 // --- SITE DATA ROUTES ---
